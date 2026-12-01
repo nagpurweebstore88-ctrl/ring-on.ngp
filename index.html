@@ -132,12 +132,29 @@ footer a{color:var(--ink);font-weight:700}
 .toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:20;max-width:calc(100vw - 32px);background:#17171d;border:1px solid var(--edge);padding:10px 16px;border-radius:2px;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
+
+/* stock colours */
+.stock{display:inline-block;align-self:flex-start;font-weight:800;font-size:1.05rem;line-height:1.2;padding:3px 10px;border-radius:3px;border:1.5px solid currentColor;background:rgba(0,0,0,.35)}
+.st-g{color:#3ddc84}.st-o{color:#ffb020}.st-r{color:#ff4545}
+.pd .stock{font-size:1.2rem;margin:2px 0 10px}
+.tag.red{background:#e02424;color:#fff}
+
+/* link to Nagpur Weeb Store, top right corner, does not move anything else */
+header{position:relative}
+.weeb{position:absolute;top:10px;right:10px;z-index:3;width:min(45vw,200px);display:flex;align-items:center;gap:8px;padding:6px 8px;text-decoration:none;color:#f5f2ff;background:rgba(17,13,28,.88);border:1px solid #8b3dff;border-radius:10px;box-shadow:0 0 14px -2px rgba(139,61,255,.6)}
+.weeb img{width:34%;height:auto;border-radius:6px;background:#fff;flex:none}
+.weeb span{display:block;font-size:.66rem;line-height:1.25;color:#cfc4ee;text-align:left}
+.weeb b{display:block;font-size:.8rem;color:#fff;margin-bottom:1px}
+.weeb:hover{box-shadow:0 0 20px 2px rgba(139,61,255,.85)}
+@media(max-width:560px){.weeb{top:4px;right:4px;width:auto;padding:3px 6px 3px 3px;gap:5px;border-radius:8px}.weeb img{width:26px;border-radius:4px}.weeb span{font-size:.6rem}.weeb b{font-size:.62rem;margin:0}.weeb i{display:none}}
+.weeb i{font-style:normal}
 </style>
 </head>
 <body>
 <div class="wall" id="wall" aria-hidden="true"></div>
 
 <header>
+  <a class="weeb" href="" id="weeb" target="_blank" rel="noopener" aria-label="Visit Nagpur Weeb Store, our anime store"><img src="images/weeb-logo.jpg" alt="" width="300" height="261"><span><b>Nagpur Weeb Store</b><i>Our anime store. Check it out</i></span></a>
   <h1><img class="logo" src="images/logo.png" width="760" height="623" alt="Ring On.NGP"></h1>
   <p class="tagline">Gothic accessories &middot; Nagpur</p>
   <ul class="range chrome" aria-label="What we sell">
@@ -203,6 +220,7 @@ const SHOP = {
   callText: "+91 89837 90150",
   instagram: "ring.on.ngp"
 };
+const WEEB_STORE_URL = "https://YOUR-USERNAME.github.io/YOUR-WEEB-STORE-REPO/";   // CHANGE to your Nagpur Weeb Store website link
 const CATEGORIES = ["Rings","Pendants","Chains","Earrings","Bracelets","More Accessories"];
 /* style: filter label such as "Gothic" or "Minimal". size: text shown on the product page.
    sizes: optional list; if present the customer must pick one and it goes into the WhatsApp message.
@@ -263,41 +281,93 @@ const PRODUCTS = [
     sizes:SIZES,images:["rings/black-circle-ring-02","rings/black-circle-ring-01"]},
   {id:25,name:"Dragon Wrap Ring",cat:"Rings",style:"Gothic",material:"",size:"Free size (adjustable)",note:"A dragon wraps its scaled body around your finger. Fits most fingers.",stock:null,price:150,tag:"",kw:"dragon wrap",
     images:["rings/dragon-wrap-ring-02","rings/dragon-wrap-ring-01"]},
-  {id:26,name:"Twin Serpent Heart Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Two coiled serpents forming a heart. Box chain included, deep (long) length.",stock:3,price:150,tag:"",kw:"serpent snake heart pendant chain",
-    images:["pendants/twin-serpent-heart-pendant-01","pendants/twin-serpent-heart-pendant-02"]},
-  {id:27,name:"Compass Star Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Round compass medallion with a gold-tone star. Box chain included, deep (long) length.",stock:3,price:150,tag:"",kw:"compass star pendant chain",
-    images:["pendants/compass-star-pendant-01"]},
-  {id:28,name:"Sun Wheel Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Engraved sun wheel (kolovrat) medallion. Box chain included, deep (long) length.",stock:3,price:150,tag:"",kw:"sun wheel kolovrat pendant chain",
+  {id:47,name:"Oni Mask Pendant, Golden Horns",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Silver oni demon mask with golden horns. Chain included.",stock:10,price:249,tag:"",kw:"oni mask pendant, golden horns pendant chain",
+    images:["pendants/oni-mask-golden-horns"]},
+  {id:48,name:"Oni Mask Pendant, Silver Horns",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"All-silver oni demon mask with sharp horns. Chain included.",stock:9,price:249,tag:"",kw:"oni mask pendant, silver horns pendant chain",
+    images:["pendants/oni-mask-silver-horns"]},
+  {id:49,name:"Sword and Dragon Pendant, Red Gems",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"A dragon coiled around a sword, set with red gems. Chain included.",stock:1,price:249,tag:"",kw:"sword and dragon pendant, red gems pendant chain",
+    images:["pendants/sword-dragon-red-gems"]},
+  {id:50,name:"Viral Black Stone Multi-Chain Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Layered chains with a black stone bar, snake accents and a small cross drop. Chain included.",stock:1,price:299,tag:"",kw:"viral black stone multi-chain pendant pendant chain",
+    images:["pendants/black-stone-multi-chain"]},
+  {id:30,name:"Cross with Wings Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Ornate cross with a black centre stone and feathered wings. Chain included.",stock:1,price:249,tag:"",kw:"cross with wings pendant pendant chain",
+    images:["pendants/cross-with-wings"]},
+  {id:31,name:"Skull Sword with Wings Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"A skull over a sword between two feathered wings. Chain included.",stock:4,price:249,tag:"",kw:"skull sword with wings pendant pendant chain",
+    images:["pendants/skull-sword-with-wings"]},
+  {id:51,name:"Witcher Wolf Pendant",cat:"Pendants",style:"Anime",material:"",size:"One size. Comes with a chain.",note:"Wolf head medallion with the Witcher look. Chain included.",stock:3,price:150,tag:"",kw:"witcher wolf pendant pendant chain",
+    images:["pendants/witcher-wolf"]},
+  {id:52,name:"Trident (Trishul) Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Sharp three-pronged trident. Chain included.",stock:6,price:150,tag:"",kw:"trident (trishul) pendant pendant chain",
+    images:["pendants/trident-trishul"]},
+  {id:29,name:"Lion Shield Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"A lion head set on a studded shield. Chain included.",stock:2,price:150,tag:"",kw:"lion shield pendant pendant chain",
+    images:["pendants/lion-shield"]},
+  {id:53,name:"Chrome Cross 1 Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Polished chrome fleury cross. Chain included.",stock:4,price:150,tag:"",kw:"chrome cross 1 pendant pendant chain",
+    images:["pendants/chrome-cross-1"]},
+  {id:54,name:"Anchor Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Anchor with a rope wrapped around it. Chain included.",stock:2,price:150,tag:"",kw:"anchor pendant pendant chain",
+    images:["pendants/anchor"]},
+  {id:55,name:"Itachi's Sharingan Pendant",cat:"Pendants",style:"Anime",material:"",size:"One size. Comes with a chain.",note:"Red Mangekyo Sharingan pendant on a black cord. Chain included.",stock:1,price:150,tag:"",kw:"itachi's sharingan pendant pendant chain",
+    images:["pendants/itachi-sharingan"]},
+  {id:56,name:"Silver Bar Pendant",cat:"Pendants",style:"Minimal",material:"",size:"One size. Comes with a chain.",note:"Plain polished silver bar. Chain included.",stock:1,price:150,tag:"",kw:"silver bar pendant pendant chain",
+    images:["pendants/silver-bar"]},
+  {id:57,name:"Arrow Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Engraved arrowhead pendant. Chain included.",stock:1,price:150,tag:"",kw:"arrow pendant pendant chain",
+    images:["pendants/arrow"]},
+  {id:26,name:"Serpent Heart Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Two coiled serpents forming a heart. Chain included.",stock:3,price:150,tag:"",kw:"serpent heart pendant pendant chain",
+    images:["pendants/serpent-heart"]},
+  {id:58,name:"Detailed Cross Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Large cross with fine engraved detail. Chain included.",stock:1,price:150,tag:"",kw:"detailed cross pendant pendant chain",
+    images:["pendants/detailed-cross"]},
+  {id:27,name:"Compass Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Round compass medallion with a gold-tone star. Chain included.",stock:2,price:150,tag:"",kw:"compass pendant pendant chain",
+    images:["pendants/compass"]},
+  {id:59,name:"Silver Thunderbolt Pendant",cat:"Pendants",style:"Minimal",material:"",size:"One size. Comes with a chain.",note:"Polished silver lightning bolt. Chain included.",stock:6,price:150,tag:"",kw:"silver thunderbolt pendant pendant chain",
+    images:["pendants/silver-thunderbolt"]},
+  {id:60,name:"Leaf Village Logo Pendant",cat:"Pendants",style:"Anime",material:"",size:"One size. Comes with a chain.",note:"Naruto Hidden Leaf Village symbol with a red stone. Chain included.",stock:2,price:150,tag:"",kw:"leaf village logo pendant pendant chain",
+    images:["pendants/leaf-village-logo"]},
+  {id:61,name:"Sharp Cross Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Open-work cross with sharp points. Chain included.",stock:1,price:150,tag:"",kw:"sharp cross pendant pendant chain",
+    images:["pendants/sharp-cross"]},
+  {id:62,name:"Burning Cross Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Flame-edged cross with a red centre. Chain included.",stock:1,price:150,tag:"",kw:"burning cross pendant pendant chain",
+    images:["pendants/burning-cross"]},
+  {id:63,name:"Wolf Circle Shield Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Wolf head inside a round studded shield. Chain included.",stock:1,price:150,tag:"",kw:"wolf circle shield pendant pendant chain",
+    images:["pendants/wolf-circle-shield"]},
+  {id:64,name:"Naruto Pendant",cat:"Pendants",style:"Anime",material:"",size:"One size. Comes with a chain.",note:"Round glass pendant with a Naruto picture. Chain included.",stock:5,price:150,tag:"",kw:"naruto pendant pendant chain",
+    images:["pendants/naruto"]},
+  {id:65,name:"Cross Arrowhead Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Arrowhead shield with a cross. Chain included.",stock:2,price:150,tag:"",kw:"cross arrowhead pendant pendant chain",
+    images:["pendants/cross-arrowhead"]},
+  {id:66,name:"Shuriken Pendant",cat:"Pendants",style:"Anime",material:"",size:"One size. Comes with a chain.",note:"Four-point ninja star. Chain included.",stock:1,price:150,tag:"",kw:"shuriken pendant pendant chain",
+    images:["pendants/shuriken"]},
+  {id:34,name:"Maui Anchor Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Carved tribal fish hook. Chain included.",stock:1,price:150,tag:"",kw:"maui anchor pendant pendant chain",
+    images:["pendants/maui-anchor"]},
+  {id:67,name:"Horned Crest Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Black and silver horned arrowhead crest. Chain included.",stock:1,price:150,tag:"",kw:"horned crest pendant pendant chain",
+    images:["pendants/horned-crest"]},
+  {id:68,name:"Heart with Wings Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a chain.",note:"Black heart with bat wings. Chain included.",stock:1,price:150,tag:"",kw:"heart with wings pendant pendant chain",
+    images:["pendants/heart-with-wings"]},
+  {id:69,name:"Heart with Pearl Pendant",cat:"Pendants",style:"Classic",material:"",size:"One size. Comes with a chain.",note:"Open heart holding a pearl. Chain included.",stock:1,price:150,tag:"",kw:"heart with pearl pendant pendant chain",
+    images:["pendants/heart-with-pearl"]},
+  {id:70,name:"Metal Yin Yang Pendant",cat:"Pendants",style:"Classic",material:"",size:"One size. Comes with a chain.",note:"Brushed metal yin yang disc. Chain included.",stock:2,price:150,tag:"",kw:"metal yin yang pendant pendant chain",
+    images:["pendants/metal-yin-yang"]},
+  {id:71,name:"Triangle Cutout Pendant",cat:"Pendants",style:"Minimal",material:"",size:"One size. Comes with a chain.",note:"Brushed metal triangle outline. Chain included.",stock:1,price:150,tag:"",kw:"triangle cutout pendant pendant chain",
+    images:["pendants/triangle-cutout"]},
+  {id:72,name:"Matte Black Thunderbolt Pendant",cat:"Pendants",style:"Minimal",material:"",size:"One size. Comes with a chain.",note:"Matte black lightning bolt on a black bead chain. Chain included.",stock:3,price:150,tag:"",kw:"matte black thunderbolt pendant pendant chain",
+    images:["pendants/matte-black-thunderbolt"]},
+  {id:28,name:"Sun Wheel Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Engraved sun wheel (kolovrat) medallion. Box chain included, deep (long) length.",stock:0,price:150,tag:"",kw:"sun wheel kolovrat pendant chain",
     images:["pendants/sun-wheel-pendant-01"]},
-  {id:29,name:"Lion Shield Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"A lion head set on a studded shield. Box chain included, deep (long) length.",stock:3,price:150,tag:"",kw:"lion shield pendant chain",
-    images:["pendants/lion-shield-pendant-01","pendants/lion-shield-pendant-02"]},
-  {id:30,name:"Angel Wing Cross Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Winged cross with a black stone centre. Box chain included, deep (long) length.",stock:3,price:150,tag:"",kw:"angel wing cross pendant chain",
-    images:["pendants/angel-wing-cross-pendant-01","pendants/angel-wing-cross-pendant-02"]},
-  {id:31,name:"Winged Skull Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Skull with a dagger between feathered wings. Box chain included, deep (long) length.",stock:6,price:150,tag:"",kw:"skull wings sword dagger pendant chain",
-    images:["pendants/winged-skull-pendant-01","pendants/winged-skull-pendant-02"]},
-  {id:32,name:"Bat Wing Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Sleek bat-wing cut-out pendant. Box chain included, deep (long) length.",stock:3,price:150,tag:"",kw:"bat wing pendant chain",
+  {id:32,name:"Bat Wing Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Sleek bat-wing cut-out pendant. Box chain included, deep (long) length.",stock:0,price:150,tag:"",kw:"bat wing pendant chain",
     images:["pendants/bat-wing-pendant-01","pendants/bat-wing-pendant-02"]},
-  {id:33,name:"Headphone Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Tiny headphones for music lovers. Box chain included, deep (long) length.",stock:3,price:150,tag:"",kw:"headphone music pendant chain",
+  {id:33,name:"Headphone Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Tiny headphones for music lovers. Box chain included, deep (long) length.",stock:0,price:150,tag:"",kw:"headphone music pendant chain",
     images:["pendants/headphone-pendant-01","pendants/headphone-pendant-02"]},
-  {id:34,name:"Fish Hook Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Carved tribal-style fish hook. Box chain included, deep (long) length.",stock:3,price:150,tag:"",kw:"fish hook tribal pendant chain",
-    images:["pendants/fish-hook-pendant-01","pendants/fish-hook-pendant-02"]},
-  {id:35,name:"Crystal Cross Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Slim cross with an inlaid centre stone. Box chain included, deep (long) length.",stock:3,price:150,tag:"",kw:"cross crystal pendant chain",
+  {id:35,name:"Crystal Cross Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Slim cross with an inlaid centre stone. Box chain included, deep (long) length.",stock:0,price:150,tag:"",kw:"cross crystal pendant chain",
     images:["pendants/crystal-cross-pendant-01","pendants/crystal-cross-pendant-02"]},
-  {id:36,name:"Pentagram Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Polished pentagram in a circle. Box chain included, deep (long) length.",stock:3,price:150,tag:"",kw:"pentagram star pendant chain",
+  {id:36,name:"Pentagram Pendant",cat:"Pendants",style:"Gothic",material:"",size:"One size. Comes with a box chain (deep / long length).",note:"Polished pentagram in a circle. Box chain included, deep (long) length.",stock:0,price:150,tag:"",kw:"pentagram star pendant chain",
     images:["pendants/pentagram-pendant-01","pendants/pentagram-pendant-02"]},
-  {id:37,name:"Tulip Anti-Tarnish Pink and Gold Pendant",cat:"Pendants",style:"Classic",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Pink crystal tulip pendant in gold. Anti-tarnish. Comes with an anti-tarnish chain.",stock:null,price:300,tag:"New",kw:"tulip pink gold flower crystal",
+  {id:37,name:"Tulip Anti-Tarnish Pink and Gold Pendant",cat:"Pendants",style:"Classic",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Pink crystal tulip pendant in gold. Anti-tarnish. Comes with an anti-tarnish chain.",stock:0,price:300,tag:"New",kw:"tulip pink gold flower crystal",
     images:["pendants/tulip-pendant-pink-gold-01"]},
-  {id:38,name:"Tulip Anti-Tarnish Blue and Gold Pendant",cat:"Pendants",style:"Classic",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Blue and green crystal tulip pendant in gold. Anti-tarnish. Comes with an anti-tarnish chain.",stock:null,price:300,tag:"New",kw:"tulip blue gold flower crystal",
+  {id:38,name:"Tulip Anti-Tarnish Blue and Gold Pendant",cat:"Pendants",style:"Classic",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Blue and green crystal tulip pendant in gold. Anti-tarnish. Comes with an anti-tarnish chain.",stock:0,price:300,tag:"New",kw:"tulip blue gold flower crystal",
     images:["pendants/tulip-pendant-blue-gold-01"]},
-  {id:39,name:"Anti-Tarnish Butterfly Pendant, Aqua",cat:"Pendants",style:"Cute",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Butterfly pendant with aqua wings and sparkling stones. Anti-tarnish. Comes with an anti-tarnish chain.",stock:null,price:150,tag:"New",kw:"butterfly aqua",
+  {id:39,name:"Anti-Tarnish Butterfly Pendant, Aqua",cat:"Pendants",style:"Cute",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Butterfly pendant with aqua wings and sparkling stones. Anti-tarnish. Comes with an anti-tarnish chain.",stock:0,price:150,tag:"New",kw:"butterfly aqua",
     images:["pendants/butterfly-pendant-aqua-01"]},
-  {id:40,name:"Anti-Tarnish Butterfly Pendant, Pink",cat:"Pendants",style:"Cute",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Butterfly pendant with pink wings and sparkling stones. Anti-tarnish. Comes with an anti-tarnish chain.",stock:null,price:150,tag:"New",kw:"butterfly pink",
+  {id:40,name:"Anti-Tarnish Butterfly Pendant, Pink",cat:"Pendants",style:"Cute",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Butterfly pendant with pink wings and sparkling stones. Anti-tarnish. Comes with an anti-tarnish chain.",stock:0,price:150,tag:"New",kw:"butterfly pink",
     images:["pendants/butterfly-pendant-pink-01"]},
-  {id:41,name:"Anti-Tarnish Butterfly Pendant, Blue and Pink",cat:"Pendants",style:"Cute",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Butterfly pendant with blue and pink wings and sparkling stones. Anti-tarnish. Comes with an anti-tarnish chain.",stock:null,price:150,tag:"New",kw:"butterfly blue pink",
+  {id:41,name:"Anti-Tarnish Butterfly Pendant, Blue and Pink",cat:"Pendants",style:"Cute",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Butterfly pendant with blue and pink wings and sparkling stones. Anti-tarnish. Comes with an anti-tarnish chain.",stock:0,price:150,tag:"New",kw:"butterfly blue pink",
     images:["pendants/butterfly-pendant-blue-pink-01"]},
-  {id:42,name:"Anti-Tarnish Silver Heart Pendant",cat:"Pendants",style:"Minimal",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Open heart knotted on a fine silver chain. Anti-tarnish. Comes with an anti-tarnish chain.",stock:null,price:150,tag:"New",kw:"heart silver love",
+  {id:42,name:"Anti-Tarnish Silver Heart Pendant",cat:"Pendants",style:"Minimal",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Open heart knotted on a fine silver chain. Anti-tarnish. Comes with an anti-tarnish chain.",stock:0,price:150,tag:"New",kw:"heart silver love",
     images:["pendants/silver-heart-pendant-01","pendants/silver-heart-pendant-02"]},
-  {id:43,name:"Anti-Tarnish Gold Heart Pendant",cat:"Pendants",style:"Minimal",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Open heart knotted on a fine gold chain. Anti-tarnish. Comes with an anti-tarnish chain.",stock:null,price:150,tag:"New",kw:"heart gold love",
+  {id:43,name:"Anti-Tarnish Gold Heart Pendant",cat:"Pendants",style:"Minimal",material:"",size:"One size. Comes with an anti-tarnish chain.",note:"Open heart knotted on a fine gold chain. Anti-tarnish. Comes with an anti-tarnish chain.",stock:0,price:150,tag:"New",kw:"heart gold love",
     images:["pendants/gold-heart-pendant-01","pendants/gold-heart-pendant-02"]},
   {id:44,name:"Tulip Anti-Tarnish Silver and Pink Bracelet",cat:"Bracelets",style:"Classic",material:"",size:"",note:"Silver bracelet with pink crystal tulip leaves. Anti-tarnish.",stock:null,price:300,tag:"New",kw:"tulip silver pink flower crystal bracelet",
     images:["bracelets/tulip-bracelet-silver-pink-01"]},
@@ -336,6 +406,7 @@ const iconFor = c => ICONS[c] || ICONS["More Accessories"];
   <g transform="translate(420 820) rotate(-205) scale(1.4)" opacity=".8">${strand}</g></svg>`;
 })();
 
+$("weeb").href = WEEB_STORE_URL;
 $("ig").textContent = "@" + SHOP.instagram;
 $("ig").href = "https://instagram.com/" + SHOP.instagram;
 $("wa1").textContent = SHOP.whatsappText;
@@ -348,22 +419,26 @@ function toast(msg){ const t=$("toast"); t.textContent=msg; t.classList.add("on"
 const hasOpts = p => !!(p.sizes||p.colors);
 const inCart = id => Object.keys(cart).filter(k=>k.split("|")[0]==id).reduce((n,k)=>n+cart[k],0);
 const sold = p => p.stock!==null && p.stock<=0;
+const stockHtml = p => { if(p.stock===null) return ""; 
+  if(p.stock<=0) return '<span class="stock st-r">Sold out</span>';
+  const c = p.stock>3 ? "st-g" : p.stock===1 ? "st-r" : "st-o";
+  return `<span class="stock ${c}">${p.stock} in stock${p.stock===1?" \u00b7 Last piece":""}</span>`; };
 const imgTag = (p,alt) => `<img src="images/${esc(p.image)}.jpg" alt="${esc(alt)}" loading="lazy" onerror="this.remove()">`;
 
 function grid(){
   const list = PRODUCTS.filter(p =>
     p.cat===cat && (!style||p.style===style) &&
-    (p.name+" "+(p.style||"")+" "+(p.material||"")+" "+p.cat+" "+(p.kw||"")).toLowerCase().includes(term));
+    (p.name+" "+(p.style||"")+" "+(p.material||"")+" "+p.cat+" "+(p.kw||"")).toLowerCase().includes(term)).sort((a,b)=>sold(a)-sold(b));
   $("grid").innerHTML = list.length ? list.map(p => `
     <article class="card" data-id="${p.id}" tabindex="0">
       <div class="pic">
         ${iconFor(p.cat)}${p.image ? imgTag(p,p.name) : ""}
-        ${sold(p) ? '<span class="tag">Sold out</span>' : p.stock!==null&&p.stock<=2 ? `<span class="tag">Only ${p.stock} left</span>` : p.tag ? `<span class="tag">${esc(p.tag)}</span>` : ""}
+        ${sold(p) ? '<span class="tag red">Sold out</span>' : p.tag ? `<span class="tag">${esc(p.tag)}</span>` : ""}
       </div>
       <div class="info">
         <div class="name">${esc(p.name)}</div>
         <div class="meta">${esc([p.style,p.colors?p.colors.map(c=>c.n).join(" / "):"",p.size].filter(Boolean).join(", ") || p.cat)}</div>
-        ${p.stock!==null?`<div class="meta">${p.stock>0 ? p.stock+" in stock" : "Out of stock"}</div>`:""}
+        ${stockHtml(p)}
         <div class="price">${rs(p.price)}</div>
         <button class="add" data-id="${p.id}" ${sold(p)?"disabled":""}>${sold(p)?"Sold out":hasOpts(p)?"Choose options":"Add to cart"}</button>
       </div>
@@ -403,7 +478,7 @@ const COVERS={"Rings":"rings","Pendants":"pendants","Bracelets":"bracelets"};
 function home(){
   $("folders").innerHTML = CATEGORIES.map(c=>{
     const l=PRODUCTS.filter(p=>p.cat===c), cv=l.find(p=>p.image), cc=COVERS[c];
-    return `<button class="fold" data-f="${esc(c)}"><div class="cov">${iconFor(c)}${cc?`<img src="images/covers/${cc}.jpg" alt="${esc(c)}">`:(cv?imgTag(cv,""):"")}</div><b class="chrome">${esc(c)}</b><small>${l.length?l.length+" piece"+(l.length>1?"s":""):"Coming soon"}</small></button>`;
+    return `<button class="fold" data-f="${esc(c)}"><div class="cov">${iconFor(c)}${cc?`<img src="images/covers/${cc}.jpg" alt="${esc(c)}">`:(cv?imgTag(cv,""):"")}</div><b class="chrome">${esc(c)}</b><small>${l.filter(p=>!sold(p)).length?l.filter(p=>!sold(p)).length+" piece"+(l.filter(p=>!sold(p)).length>1?"s":"")+" in stock":(l.length?"Sold out":"Coming soon")}</small></button>`;
   }).join("");
 }
 
@@ -441,10 +516,10 @@ function openP(p){
   im.hidden=!p.image; im.removeAttribute("src");
   if(p.image){ im.src="images/"+p.image+".jpg"; im.alt=p.name; $("zico").innerHTML=""; } else $("zico").innerHTML=iconFor(p.cat);
   zapply();
-  const rows=[["Style",p.style],["Material",p.material],["Size",p.size],["Category",p.cat],["Details",p.note],["Availability",p.stock===null?"":p.stock>0?(p.stock<=2?"Only "+p.stock+" left":p.stock+" in stock"):"Sold out"]].filter(r=>r[1]);
+  const rows=[["Style",p.style],["Material",p.material],["Size",p.size],["Category",p.cat],["Details",p.note]].filter(r=>r[1]);
   const q=encodeURIComponent(`Hi Ring On.NGP! I have a question about ${p.name} (${rs(p.price)}).`);
   $("pd").innerHTML=`<div id="thumbwrap">${thumbsHtml(p.images||[])}</div>
-  <h2 class="pn chrome">${esc(p.name)}</h2><div class="price">${rs(p.price)}</div>
+  <h2 class="pn chrome">${esc(p.name)}</h2><div class="price">${rs(p.price)}</div>${stockHtml(p)}
   ${p.colors?`<div class="opt"><b>Colour</b><div class="chips">${p.colors.map(c=>`<button data-co="${esc(c.n)}">${esc(c.n)}</button>`).join("")}</div></div>`:""}
   ${p.sizes?`<div class="opt"><b>Size</b><div class="chips">${p.sizes.map(v=>`<button data-sz="${esc(v)}">${esc(v)}</button>`).join("")}</div></div>`:""}
   <div class="opt"><button class="add" data-id="${p.id}" ${sold(p)?"disabled":""}>${sold(p)?"Sold out":"Add to cart"}</button></div>
