@@ -148,6 +148,16 @@ header{position:relative}
 .weeb:hover{box-shadow:0 0 20px 2px rgba(139,61,255,.85)}
 @media(max-width:560px){.weeb{top:4px;right:4px;width:auto;padding:3px 6px 3px 3px;gap:5px;border-radius:8px}.weeb img{width:26px;border-radius:4px}.weeb span{font-size:.6rem}.weeb b{font-size:.62rem;margin:0}.weeb i{display:none}}
 .weeb i{font-style:normal}
+
+.homelink{display:inline-block;line-height:0}
+.pvtop{display:flex;align-items:center;justify-content:space-between}
+.phome{display:block;line-height:0}.phome img{height:38px;width:auto;mix-blend-mode:screen}
+.weebban{display:flex;align-items:center;gap:14px;margin:0 0 20px;padding:12px 14px;text-decoration:none;color:#f5f2ff;background:linear-gradient(135deg,#1a0f33,#07060b);border:2px solid #8b3dff;border-radius:12px;box-shadow:0 0 22px 2px rgba(139,61,255,.55);animation:wpulse 2.4s ease-in-out infinite}
+.weebban img{width:72px;height:auto;border-radius:10px;background:#fff;flex:none}
+.weebban b{display:block;font-size:1.1rem;color:#fff;line-height:1.25}
+.weebban i{display:block;font-style:normal;font-size:.9rem;color:#cfc4ee;margin-top:3px}
+@keyframes wpulse{50%{box-shadow:0 0 34px 6px rgba(139,61,255,.85)}}
+@media(prefers-reduced-motion:reduce){.weebban{animation:none}}
 </style>
 </head>
 <body>
@@ -155,7 +165,7 @@ header{position:relative}
 
 <header>
   <a class="weeb" href="" id="weeb" target="_blank" rel="noopener" aria-label="Visit Nagpur Weeb Store, our anime store"><img src="images/weeb-logo.jpg" alt="" width="300" height="261"><span><b>Nagpur Weeb Store</b><i>Our anime store. Check it out</i></span></a>
-  <h1><img class="logo" src="images/logo.png" width="760" height="623" alt="Ring On.NGP"></h1>
+  <h1><a href="#/" class="homelink" aria-label="Ring On.NGP home" onclick="scrollTo(0,0)"><img class="logo" src="images/logo.png" width="760" height="623" alt="Ring On.NGP"></a></h1>
   <p class="tagline">Gothic accessories &middot; Nagpur</p>
   <ul class="range chrome" aria-label="What we sell">
     <li>Rings</li><li>Pendants</li><li>Chains</li><li>Earrings</li><li>Bracelets</li><li>&amp; more</li>
@@ -164,7 +174,7 @@ header{position:relative}
   <p class="lead">Choose your pieces, add them to the cart and send the order on WhatsApp. We confirm everything in chat.</p>
 </header>
 
-<main id="home"><h2 class="sec chrome">Shop by category</h2><div class="folders" id="folders"></div></main>
+<main id="home"><a class="weebban" id="weeb2" target="_blank" rel="noopener"><img src="images/weeb-logo.jpg" alt="" width="300" height="261"><span><b>Love anime? Visit our Nagpur Weeb Store</b><i>Figures, posters, stickers, keychains and more. Tap to check it out &rarr;</i></span></a><h2 class="sec chrome">Shop by category</h2><div class="folders" id="folders"></div></main>
 
 <section id="folder" hidden>
   <div class="tools">
@@ -179,7 +189,7 @@ header{position:relative}
 </section>
 
 <div class="pv" id="pv" hidden>
-  <div class="pvtop"><button class="back" id="pback">&larr; Back</button></div>
+  <div class="pvtop"><button class="back" id="pback">&larr; Back</button><a href="#/" class="phome" aria-label="Ring On.NGP home"><img src="images/logo.png" alt="Ring On.NGP"></a></div>
   <div class="zoom" id="zoom">
     <img id="zimg" alt="" draggable="false">
     <div class="zico" id="zico"></div>
@@ -220,7 +230,7 @@ const SHOP = {
   callText: "+91 89837 90150",
   instagram: "ring.on.ngp"
 };
-const WEEB_STORE_URL = "https://YOUR-USERNAME.github.io/YOUR-WEEB-STORE-REPO/";   // CHANGE to your Nagpur Weeb Store website link
+const WEEB_STORE_URL = "https://nagpurweebstore88-ctrl.github.io/Nagpur-weeb-store-/#/";
 const CATEGORIES = ["Rings","Pendants","Chains","Earrings","Bracelets","More Accessories"];
 /* style: filter label such as "Gothic" or "Minimal". size: text shown on the product page.
    sizes: optional list; if present the customer must pick one and it goes into the WhatsApp message.
@@ -406,7 +416,7 @@ const iconFor = c => ICONS[c] || ICONS["More Accessories"];
   <g transform="translate(420 820) rotate(-205) scale(1.4)" opacity=".8">${strand}</g></svg>`;
 })();
 
-$("weeb").href = WEEB_STORE_URL;
+$("weeb").href = WEEB_STORE_URL; $("weeb2").href = WEEB_STORE_URL;
 $("ig").textContent = "@" + SHOP.instagram;
 $("ig").href = "https://instagram.com/" + SHOP.instagram;
 $("wa1").textContent = SHOP.whatsappText;
