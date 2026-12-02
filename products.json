@@ -1,0 +1,1645 @@
+{
+ "categories": [
+  "Rings",
+  "Pendants",
+  "Chains",
+  "Earrings",
+  "Bracelets",
+  "More Accessories"
+ ],
+ "sizes": [
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "products": [
+  {
+   "id": 1,
+   "name": "Snake Ring",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "The viral snake ring. Fits most fingers.",
+   "stock": null,
+   "price": 99,
+   "tag": "Viral",
+   "images": [
+    "rings/snake-ring-04",
+    "rings/snake-ring-01",
+    "rings/snake-ring-02",
+    "rings/snake-ring-03",
+    "rings/snake-ring-05",
+    "rings/snake-ring-06"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Basic Band Ring",
+   "cat": "Rings",
+   "style": "Minimal",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Plain, slim band. Available in silver and gold.",
+   "stock": null,
+   "price": 49,
+   "tag": "",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "colors": [
+    {
+     "n": "Silver",
+     "images": [
+      "rings/basic-band-ring-01",
+      "rings/basic-band-ring-02"
+     ]
+    },
+    {
+     "n": "Gold",
+     "images": [
+      "rings/basic-band-ring-gold-01",
+      "rings/basic-band-ring-gold-02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Shenron Dragon Ring",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "A coiled dragon wraps around your finger.",
+   "stock": null,
+   "price": 149,
+   "tag": "",
+   "kw": "shenron dragon",
+   "images": [
+    "rings/dragon-ring-01",
+    "rings/dragon-ring-04",
+    "rings/dragon-ring-02",
+    "rings/dragon-ring-03"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Phoenix Eagle Ring",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Wings spread wide. A bold statement ring.",
+   "stock": null,
+   "price": 149,
+   "tag": "",
+   "kw": "phoenix eagle wings",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/phoenix-eagle-ring-02",
+    "rings/phoenix-eagle-ring-04",
+    "rings/phoenix-eagle-ring-01",
+    "rings/phoenix-eagle-ring-03"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Crown Ring",
+   "cat": "Rings",
+   "style": "Royal",
+   "material": "",
+   "size": "Different sizes",
+   "note": "A fine crown pattern all the way round.",
+   "stock": null,
+   "price": 149,
+   "tag": "",
+   "kw": "crown king queen",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/crown-ring-03",
+    "rings/crown-ring-04",
+    "rings/crown-ring-01",
+    "rings/crown-ring-02"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Chrome Cross Ring 1",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Open-work cross design with a chrome finish.",
+   "stock": null,
+   "price": 199,
+   "tag": "New",
+   "kw": "cross chrome",
+   "images": [
+    "rings/chrome-cross-ring-1-02",
+    "rings/chrome-cross-ring-1-03",
+    "rings/chrome-cross-ring-1-01"
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Butterfly Ring 1",
+   "cat": "Rings",
+   "style": "Cute",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Black enamel butterfly with sparkling stones. Silver and golden.",
+   "stock": null,
+   "price": 50,
+   "tag": "New",
+   "kw": "butterfly",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "colors": [
+    {
+     "n": "Gold",
+     "images": [
+      "rings/butterfly-ring-1-gold-04",
+      "rings/butterfly-ring-1-gold-03",
+      "rings/butterfly-ring-1-gold-01",
+      "rings/butterfly-ring-1-gold-02"
+     ]
+    },
+    {
+     "n": "Silver",
+     "images": [
+      "rings/butterfly-ring-1-silver-04",
+      "rings/butterfly-ring-1-silver-03",
+      "rings/butterfly-ring-1-silver-01",
+      "rings/butterfly-ring-1-silver-02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Butterfly Ring 2",
+   "cat": "Rings",
+   "style": "Cute",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Silver butterfly ring with a delicate finish.",
+   "stock": null,
+   "price": 50,
+   "tag": "",
+   "kw": "butterfly",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/butterfly-ring-2-silver-02",
+    "rings/butterfly-ring-2-silver-01",
+    "rings/butterfly-ring-2-silver-03"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Feather Arrow Ring",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "A feather and arrow wrapped around your finger. Fits most fingers.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "feather arrow wrap",
+   "images": [
+    "rings/feather-arrow-ring-02",
+    "rings/feather-arrow-ring-01",
+    "rings/feather-arrow-ring-03",
+    "rings/feather-arrow-ring-04",
+    "rings/feather-arrow-ring-05"
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Broad Silver Stainless Steel Ring",
+   "cat": "Rings",
+   "style": "Minimal",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Broad polished stainless steel band. Does not rust.",
+   "stock": null,
+   "price": 99,
+   "tag": "",
+   "kw": "broad steel stainless band",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/broad-steel-ring-03",
+    "rings/broad-steel-ring-01",
+    "rings/broad-steel-ring-02",
+    "rings/broad-steel-ring-04",
+    "rings/broad-steel-ring-05"
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Evil Eye Ring 1",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Evil eye stone to ward off bad vibes.",
+   "stock": null,
+   "price": 50,
+   "tag": "",
+   "kw": "evil eye nazar",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/evil-eye-ring-1-03",
+    "rings/evil-eye-ring-1-01",
+    "rings/evil-eye-ring-1-02",
+    "rings/evil-eye-ring-1-04"
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Wooden Band Ring",
+   "cat": "Rings",
+   "style": "Classic",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Real wood inlay set in a steel band. Silver and black edges.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "wood wooden band",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "colors": [
+    {
+     "n": "Silver",
+     "images": [
+      "rings/wooden-band-ring-silver-02",
+      "rings/wooden-band-ring-silver-01"
+     ]
+    },
+    {
+     "n": "Black",
+     "images": [
+      "rings/wooden-band-ring-black-02",
+      "rings/wooden-band-ring-black-01"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Cut Silver Band Ring",
+   "cat": "Rings",
+   "style": "Classic",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Silver band with diamond-cut faces that catch the light.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "silver cut band diamond",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/cut-silver-band-ring-01",
+    "rings/cut-silver-band-ring-02",
+    "rings/cut-silver-band-ring-worn-01",
+    "rings/cut-silver-band-ring-worn-02"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Black Band Ring with Silver Borders",
+   "cat": "Rings",
+   "style": "Classic",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Black centre with sharp silver borders.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "black band silver border",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/black-band-ring-silver-border-01",
+    "rings/black-band-ring-silver-border-02",
+    "rings/black-band-ring-silver-border-worn-01",
+    "rings/black-band-ring-silver-border-worn-02",
+    "rings/black-band-ring-silver-border-worn-03"
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Spinner Chain Band Ring",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Different sizes",
+   "note": "A chain that spins around the band. Great fidget ring. Silver and black.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "spinner chain band fidget",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "colors": [
+    {
+     "n": "Silver",
+     "images": [
+      "rings/spinner-chain-band-ring-silver-02",
+      "rings/spinner-chain-band-ring-silver-01",
+      "rings/spinner-chain-band-ring-silver-worn-01",
+      "rings/spinner-chain-band-ring-silver-worn-02"
+     ]
+    },
+    {
+     "n": "Black",
+     "images": [
+      "rings/spinner-chain-band-ring-black-01",
+      "rings/spinner-chain-band-ring-black-02",
+      "rings/spinner-chain-band-ring-black-worn-01",
+      "rings/spinner-chain-band-ring-black-worn-02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Matt Black Band Ring",
+   "cat": "Rings",
+   "style": "Minimal",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Smooth matt black finish. Simple and clean.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "matt matte black band",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/matt-black-band-ring-01",
+    "rings/matt-black-band-ring-02"
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Gloss Black Band Ring",
+   "cat": "Rings",
+   "style": "Minimal",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Mirror-shine black band.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "gloss glossy black band",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/gloss-black-band-ring-02",
+    "rings/gloss-black-band-ring-01",
+    "rings/gloss-black-band-ring-worn-01",
+    "rings/gloss-black-band-ring-worn-02"
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Black Stone Ring",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Long oval black stone in an antique silver setting.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "black stone onyx oval",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/black-stone-ring-long-01",
+    "rings/black-stone-ring-long-02"
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Scorpion Tail Ring",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "A scorpion wrapped around your finger with a red stone. Fits most fingers.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "scorpion tail red stone wrap",
+   "images": [
+    "rings/scorpion-tail-ring-01",
+    "rings/scorpion-tail-ring-02",
+    "rings/scorpion-tail-ring-03",
+    "rings/scorpion-tail-ring-worn-01",
+    "rings/scorpion-tail-ring-worn-02"
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Leaf Ring",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Silver leaf on black enamel with engraved flowers on the sides.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "leaf signet",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/leaf-ring-02",
+    "rings/leaf-ring-01",
+    "rings/leaf-ring-worn-01",
+    "rings/leaf-ring-worn-02"
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Knights Shield Ring",
+   "cat": "Rings",
+   "style": "Royal",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Sword and shield crest with engraved sides.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "knight shield sword crest",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/knights-shield-ring-02",
+    "rings/knights-shield-ring-01",
+    "rings/knights-shield-ring-worn-01",
+    "rings/knights-shield-ring-worn-02"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Trinity Ring",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Celtic trinity knot signet.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "trinity celtic knot signet",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/trinity-ring-02",
+    "rings/trinity-ring-01",
+    "rings/trinity-ring-worn-01",
+    "rings/trinity-ring-worn-02"
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Yin Yang Ring",
+   "cat": "Rings",
+   "style": "Classic",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Black and white enamel yin yang signet.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "yin yang signet",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/yin-yang-ring-02",
+    "rings/yin-yang-ring-01"
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Black Circle Ring",
+   "cat": "Rings",
+   "style": "Minimal",
+   "material": "",
+   "size": "Different sizes",
+   "note": "Round black face on a polished silver band.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "black circle round signet",
+   "sizes": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "images": [
+    "rings/black-circle-ring-02",
+    "rings/black-circle-ring-01"
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Dragon Wrap Ring",
+   "cat": "Rings",
+   "style": "Gothic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "A dragon wraps its scaled body around your finger. Fits most fingers.",
+   "stock": null,
+   "price": 150,
+   "tag": "",
+   "kw": "dragon wrap",
+   "images": [
+    "rings/dragon-wrap-ring-02",
+    "rings/dragon-wrap-ring-01"
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Oni Mask Pendant, Golden Horns",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Silver oni demon mask with golden horns. Chain included.",
+   "stock": 10,
+   "price": 249,
+   "tag": "",
+   "kw": "oni mask pendant, golden horns pendant chain",
+   "images": [
+    "pendants/oni-mask-golden-horns"
+   ]
+  },
+  {
+   "id": 48,
+   "name": "Oni Mask Pendant, Silver Horns",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "All-silver oni demon mask with sharp horns. Chain included.",
+   "stock": 9,
+   "price": 249,
+   "tag": "",
+   "kw": "oni mask pendant, silver horns pendant chain",
+   "images": [
+    "pendants/oni-mask-silver-horns"
+   ]
+  },
+  {
+   "id": 49,
+   "name": "Sword and Dragon Pendant, Red Gems",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "A dragon coiled around a sword, set with red gems. Chain included.",
+   "stock": 1,
+   "price": 249,
+   "tag": "",
+   "kw": "sword and dragon pendant, red gems pendant chain",
+   "images": [
+    "pendants/sword-dragon-red-gems"
+   ]
+  },
+  {
+   "id": 50,
+   "name": "Viral Black Stone Multi-Chain Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Layered chains with a black stone bar, snake accents and a small cross drop. Chain included.",
+   "stock": 1,
+   "price": 299,
+   "tag": "",
+   "kw": "viral black stone multi-chain pendant pendant chain",
+   "images": [
+    "pendants/black-stone-multi-chain"
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Cross with Wings Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Ornate cross with a black centre stone and feathered wings. Chain included.",
+   "stock": 1,
+   "price": 249,
+   "tag": "",
+   "kw": "cross with wings pendant pendant chain",
+   "images": [
+    "pendants/cross-with-wings"
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Skull Sword with Wings Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "A skull over a sword between two feathered wings. Chain included.",
+   "stock": 4,
+   "price": 249,
+   "tag": "",
+   "kw": "skull sword with wings pendant pendant chain",
+   "images": [
+    "pendants/skull-sword-with-wings"
+   ]
+  },
+  {
+   "id": 51,
+   "name": "Witcher Wolf Pendant",
+   "cat": "Pendants",
+   "style": "Anime",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Wolf head medallion with the Witcher look. Chain included.",
+   "stock": 3,
+   "price": 150,
+   "tag": "",
+   "kw": "witcher wolf pendant pendant chain",
+   "images": [
+    "pendants/witcher-wolf"
+   ]
+  },
+  {
+   "id": 52,
+   "name": "Trident (Trishul) Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Sharp three-pronged trident. Chain included.",
+   "stock": 6,
+   "price": 150,
+   "tag": "",
+   "kw": "trident (trishul) pendant pendant chain",
+   "images": [
+    "pendants/trident-trishul"
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Lion Shield Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "A lion head set on a studded shield. Chain included.",
+   "stock": 2,
+   "price": 150,
+   "tag": "",
+   "kw": "lion shield pendant pendant chain",
+   "images": [
+    "pendants/lion-shield"
+   ]
+  },
+  {
+   "id": 53,
+   "name": "Chrome Cross 1 Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Polished chrome fleury cross. Chain included.",
+   "stock": 4,
+   "price": 150,
+   "tag": "",
+   "kw": "chrome cross 1 pendant pendant chain",
+   "images": [
+    "pendants/chrome-cross-1"
+   ]
+  },
+  {
+   "id": 54,
+   "name": "Anchor Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Anchor with a rope wrapped around it. Chain included.",
+   "stock": 2,
+   "price": 150,
+   "tag": "",
+   "kw": "anchor pendant pendant chain",
+   "images": [
+    "pendants/anchor"
+   ]
+  },
+  {
+   "id": 55,
+   "name": "Itachi's Sharingan Pendant",
+   "cat": "Pendants",
+   "style": "Anime",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Red Mangekyo Sharingan pendant on a black cord. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "itachi's sharingan pendant pendant chain",
+   "images": [
+    "pendants/itachi-sharingan"
+   ]
+  },
+  {
+   "id": 56,
+   "name": "Silver Bar Pendant",
+   "cat": "Pendants",
+   "style": "Minimal",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Plain polished silver bar. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "silver bar pendant pendant chain",
+   "images": [
+    "pendants/silver-bar"
+   ]
+  },
+  {
+   "id": 57,
+   "name": "Arrow Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Engraved arrowhead pendant. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "arrow pendant pendant chain",
+   "images": [
+    "pendants/arrow"
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Serpent Heart Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Two coiled serpents forming a heart. Chain included.",
+   "stock": 3,
+   "price": 150,
+   "tag": "",
+   "kw": "serpent heart pendant pendant chain",
+   "images": [
+    "pendants/serpent-heart"
+   ]
+  },
+  {
+   "id": 58,
+   "name": "Detailed Cross Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Large cross with fine engraved detail. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "detailed cross pendant pendant chain",
+   "images": [
+    "pendants/detailed-cross"
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Compass Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Round compass medallion with a gold-tone star. Chain included.",
+   "stock": 2,
+   "price": 150,
+   "tag": "",
+   "kw": "compass pendant pendant chain",
+   "images": [
+    "pendants/compass"
+   ]
+  },
+  {
+   "id": 59,
+   "name": "Silver Thunderbolt Pendant",
+   "cat": "Pendants",
+   "style": "Minimal",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Polished silver lightning bolt. Chain included.",
+   "stock": 6,
+   "price": 150,
+   "tag": "",
+   "kw": "silver thunderbolt pendant pendant chain",
+   "images": [
+    "pendants/silver-thunderbolt"
+   ]
+  },
+  {
+   "id": 60,
+   "name": "Leaf Village Logo Pendant",
+   "cat": "Pendants",
+   "style": "Anime",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Naruto Hidden Leaf Village symbol with a red stone. Chain included.",
+   "stock": 2,
+   "price": 150,
+   "tag": "",
+   "kw": "leaf village logo pendant pendant chain",
+   "images": [
+    "pendants/leaf-village-logo"
+   ]
+  },
+  {
+   "id": 61,
+   "name": "Sharp Cross Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Open-work cross with sharp points. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "sharp cross pendant pendant chain",
+   "images": [
+    "pendants/sharp-cross"
+   ]
+  },
+  {
+   "id": 62,
+   "name": "Burning Cross Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Flame-edged cross with a red centre. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "burning cross pendant pendant chain",
+   "images": [
+    "pendants/burning-cross"
+   ]
+  },
+  {
+   "id": 63,
+   "name": "Wolf Circle Shield Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Wolf head inside a round studded shield. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "wolf circle shield pendant pendant chain",
+   "images": [
+    "pendants/wolf-circle-shield"
+   ]
+  },
+  {
+   "id": 64,
+   "name": "Naruto Pendant",
+   "cat": "Pendants",
+   "style": "Anime",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Round glass pendant with a Naruto picture. Chain included.",
+   "stock": 5,
+   "price": 150,
+   "tag": "",
+   "kw": "naruto pendant pendant chain",
+   "images": [
+    "pendants/naruto"
+   ]
+  },
+  {
+   "id": 65,
+   "name": "Cross Arrowhead Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Arrowhead shield with a cross. Chain included.",
+   "stock": 2,
+   "price": 150,
+   "tag": "",
+   "kw": "cross arrowhead pendant pendant chain",
+   "images": [
+    "pendants/cross-arrowhead"
+   ]
+  },
+  {
+   "id": 66,
+   "name": "Shuriken Pendant",
+   "cat": "Pendants",
+   "style": "Anime",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Four-point ninja star. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "shuriken pendant pendant chain",
+   "images": [
+    "pendants/shuriken"
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Maui Anchor Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Carved tribal fish hook. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "maui anchor pendant pendant chain",
+   "images": [
+    "pendants/maui-anchor"
+   ]
+  },
+  {
+   "id": 67,
+   "name": "Horned Crest Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Black and silver horned arrowhead crest. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "horned crest pendant pendant chain",
+   "images": [
+    "pendants/horned-crest"
+   ]
+  },
+  {
+   "id": 68,
+   "name": "Heart with Wings Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Black heart with bat wings. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "heart with wings pendant pendant chain",
+   "images": [
+    "pendants/heart-with-wings"
+   ]
+  },
+  {
+   "id": 69,
+   "name": "Heart with Pearl Pendant",
+   "cat": "Pendants",
+   "style": "Classic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Open heart holding a pearl. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "heart with pearl pendant pendant chain",
+   "images": [
+    "pendants/heart-with-pearl"
+   ]
+  },
+  {
+   "id": 70,
+   "name": "Metal Yin Yang Pendant",
+   "cat": "Pendants",
+   "style": "Classic",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Brushed metal yin yang disc. Chain included.",
+   "stock": 2,
+   "price": 150,
+   "tag": "",
+   "kw": "metal yin yang pendant pendant chain",
+   "images": [
+    "pendants/metal-yin-yang"
+   ]
+  },
+  {
+   "id": 71,
+   "name": "Triangle Cutout Pendant",
+   "cat": "Pendants",
+   "style": "Minimal",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Brushed metal triangle outline. Chain included.",
+   "stock": 1,
+   "price": 150,
+   "tag": "",
+   "kw": "triangle cutout pendant pendant chain",
+   "images": [
+    "pendants/triangle-cutout"
+   ]
+  },
+  {
+   "id": 72,
+   "name": "Matte Black Thunderbolt Pendant",
+   "cat": "Pendants",
+   "style": "Minimal",
+   "material": "",
+   "size": "One size. Comes with a chain.",
+   "note": "Matte black lightning bolt on a black bead chain. Chain included.",
+   "stock": 3,
+   "price": 150,
+   "tag": "",
+   "kw": "matte black thunderbolt pendant pendant chain",
+   "images": [
+    "pendants/matte-black-thunderbolt"
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Sun Wheel Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a box chain (deep / long length).",
+   "note": "Engraved sun wheel (kolovrat) medallion. Box chain included, deep (long) length.",
+   "stock": 0,
+   "price": 150,
+   "tag": "",
+   "kw": "sun wheel kolovrat pendant chain",
+   "images": [
+    "pendants/sun-wheel-pendant-01"
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Bat Wing Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a box chain (deep / long length).",
+   "note": "Sleek bat-wing cut-out pendant. Box chain included, deep (long) length.",
+   "stock": 0,
+   "price": 150,
+   "tag": "",
+   "kw": "bat wing pendant chain",
+   "images": [
+    "pendants/bat-wing-pendant-01",
+    "pendants/bat-wing-pendant-02"
+   ]
+  },
+  {
+   "id": 33,
+   "name": "Headphone Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a box chain (deep / long length).",
+   "note": "Tiny headphones for music lovers. Box chain included, deep (long) length.",
+   "stock": 0,
+   "price": 150,
+   "tag": "",
+   "kw": "headphone music pendant chain",
+   "images": [
+    "pendants/headphone-pendant-01",
+    "pendants/headphone-pendant-02"
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Crystal Cross Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a box chain (deep / long length).",
+   "note": "Slim cross with an inlaid centre stone. Box chain included, deep (long) length.",
+   "stock": 0,
+   "price": 150,
+   "tag": "",
+   "kw": "cross crystal pendant chain",
+   "images": [
+    "pendants/crystal-cross-pendant-01",
+    "pendants/crystal-cross-pendant-02"
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Pentagram Pendant",
+   "cat": "Pendants",
+   "style": "Gothic",
+   "material": "",
+   "size": "One size. Comes with a box chain (deep / long length).",
+   "note": "Polished pentagram in a circle. Box chain included, deep (long) length.",
+   "stock": 0,
+   "price": 150,
+   "tag": "",
+   "kw": "pentagram star pendant chain",
+   "images": [
+    "pendants/pentagram-pendant-01",
+    "pendants/pentagram-pendant-02"
+   ]
+  },
+  {
+   "id": 37,
+   "name": "Tulip Anti-Tarnish Pink and Gold Pendant",
+   "cat": "Pendants",
+   "style": "Classic",
+   "material": "",
+   "size": "One size. Comes with an anti-tarnish chain.",
+   "note": "Pink crystal tulip pendant in gold. Anti-tarnish. Comes with an anti-tarnish chain.",
+   "stock": 0,
+   "price": 300,
+   "tag": "New",
+   "kw": "tulip pink gold flower crystal",
+   "images": [
+    "pendants/tulip-pendant-pink-gold-01"
+   ]
+  },
+  {
+   "id": 38,
+   "name": "Tulip Anti-Tarnish Blue and Gold Pendant",
+   "cat": "Pendants",
+   "style": "Classic",
+   "material": "",
+   "size": "One size. Comes with an anti-tarnish chain.",
+   "note": "Blue and green crystal tulip pendant in gold. Anti-tarnish. Comes with an anti-tarnish chain.",
+   "stock": 0,
+   "price": 300,
+   "tag": "New",
+   "kw": "tulip blue gold flower crystal",
+   "images": [
+    "pendants/tulip-pendant-blue-gold-01"
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Anti-Tarnish Butterfly Pendant, Aqua",
+   "cat": "Pendants",
+   "style": "Cute",
+   "material": "",
+   "size": "One size. Comes with an anti-tarnish chain.",
+   "note": "Butterfly pendant with aqua wings and sparkling stones. Anti-tarnish. Comes with an anti-tarnish chain.",
+   "stock": 0,
+   "price": 150,
+   "tag": "New",
+   "kw": "butterfly aqua",
+   "images": [
+    "pendants/butterfly-pendant-aqua-01"
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Anti-Tarnish Butterfly Pendant, Pink",
+   "cat": "Pendants",
+   "style": "Cute",
+   "material": "",
+   "size": "One size. Comes with an anti-tarnish chain.",
+   "note": "Butterfly pendant with pink wings and sparkling stones. Anti-tarnish. Comes with an anti-tarnish chain.",
+   "stock": 0,
+   "price": 150,
+   "tag": "New",
+   "kw": "butterfly pink",
+   "images": [
+    "pendants/butterfly-pendant-pink-01"
+   ]
+  },
+  {
+   "id": 41,
+   "name": "Anti-Tarnish Butterfly Pendant, Blue and Pink",
+   "cat": "Pendants",
+   "style": "Cute",
+   "material": "",
+   "size": "One size. Comes with an anti-tarnish chain.",
+   "note": "Butterfly pendant with blue and pink wings and sparkling stones. Anti-tarnish. Comes with an anti-tarnish chain.",
+   "stock": 0,
+   "price": 150,
+   "tag": "New",
+   "kw": "butterfly blue pink",
+   "images": [
+    "pendants/butterfly-pendant-blue-pink-01"
+   ]
+  },
+  {
+   "id": 42,
+   "name": "Anti-Tarnish Silver Heart Pendant",
+   "cat": "Pendants",
+   "style": "Minimal",
+   "material": "",
+   "size": "One size. Comes with an anti-tarnish chain.",
+   "note": "Open heart knotted on a fine silver chain. Anti-tarnish. Comes with an anti-tarnish chain.",
+   "stock": 0,
+   "price": 150,
+   "tag": "New",
+   "kw": "heart silver love",
+   "images": [
+    "pendants/silver-heart-pendant-01",
+    "pendants/silver-heart-pendant-02"
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Anti-Tarnish Gold Heart Pendant",
+   "cat": "Pendants",
+   "style": "Minimal",
+   "material": "",
+   "size": "One size. Comes with an anti-tarnish chain.",
+   "note": "Open heart knotted on a fine gold chain. Anti-tarnish. Comes with an anti-tarnish chain.",
+   "stock": 0,
+   "price": 150,
+   "tag": "New",
+   "kw": "heart gold love",
+   "images": [
+    "pendants/gold-heart-pendant-01",
+    "pendants/gold-heart-pendant-02"
+   ]
+  },
+  {
+   "id": 44,
+   "name": "Tulip Anti-Tarnish Silver and Pink Bracelet",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Silver bracelet with pink crystal tulip leaves. Anti-tarnish.",
+   "stock": null,
+   "price": 300,
+   "tag": "New",
+   "kw": "tulip silver pink flower crystal bracelet",
+   "images": [
+    "bracelets/tulip-bracelet-silver-pink-01"
+   ]
+  },
+  {
+   "id": 45,
+   "name": "Tulip Anti-Tarnish Gold and Pink Bracelet",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Gold bracelet with pink crystal tulip leaves. Anti-tarnish.",
+   "stock": null,
+   "price": 300,
+   "tag": "New",
+   "kw": "tulip gold pink flower crystal bracelet",
+   "images": [
+    "bracelets/tulip-bracelet-gold-pink-01"
+   ]
+  },
+  {
+   "id": 79,
+   "name": "Flat Mesh Chain Bracelet",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Broad flat mesh chain in polished silver. For men.",
+   "stock": 3,
+   "price": 199,
+   "tag": "New",
+   "kw": "men chain bracelet flat mesh chain bracelet",
+   "images": [
+    "bracelets/flat-mesh-bracelet-01"
+   ]
+  },
+  {
+   "id": 80,
+   "name": "Wheat and Ball Chain Double Bracelet",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "A braided wheat chain paired with a fine ball chain. For men.",
+   "stock": 2,
+   "price": 199,
+   "tag": "New",
+   "kw": "men chain bracelet wheat and ball chain double bracelet",
+   "images": [
+    "bracelets/wheat-ball-double-bracelet-01"
+   ]
+  },
+  {
+   "id": 81,
+   "name": "Rope Chain Bracelet",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Classic twisted rope chain in polished silver. For men.",
+   "stock": 2,
+   "price": 199,
+   "tag": "New",
+   "kw": "men chain bracelet rope chain bracelet",
+   "images": [
+    "bracelets/rope-chain-bracelet-01"
+   ]
+  },
+  {
+   "id": 82,
+   "name": "U-Link Ball Bracelet",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Chunky U-shaped links with ball ends. For men.",
+   "stock": 2,
+   "price": 199,
+   "tag": "New",
+   "kw": "men chain bracelet u-link ball bracelet",
+   "images": [
+    "bracelets/u-link-ball-bracelet-01",
+    "bracelets/u-link-ball-bracelet-02"
+   ]
+  },
+  {
+   "id": 46,
+   "name": "Tulip Anti-Tarnish Bracelet and Pendant Combo",
+   "cat": "More Accessories",
+   "style": "Classic",
+   "material": "",
+   "size": "Bracelet and pendant set. Pendant comes with an anti-tarnish chain.",
+   "note": "Gold and pink crystal tulip bracelet with the matching pendant. Anti-tarnish. Comes with an anti-tarnish chain.",
+   "stock": null,
+   "price": 500,
+   "tag": "New",
+   "kw": "tulip combo set gold pink bracelet pendant",
+   "images": [
+    "sets/tulip-bracelet-pendant-combo-01"
+   ]
+  },
+  {
+   "id": 83,
+   "name": "Flat Curb Chain Bracelet",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Flat, matte curb chain. For men.",
+   "stock": 1,
+   "price": 149,
+   "tag": "New",
+   "kw": "curb chain men",
+   "images": [
+    "bracelets/flat-curb-bracelet-01"
+   ]
+  },
+  {
+   "id": 84,
+   "name": "Textured Link Bracelet",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Textured rectangular bars joined by rounded loops. For men.",
+   "stock": 1,
+   "price": 149,
+   "tag": "New",
+   "kw": "textured link men",
+   "images": [
+    "bracelets/textured-link-bracelet-01"
+   ]
+  },
+  {
+   "id": 85,
+   "name": "Tiger Eye and Black Stone Chain Bracelet",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Half tiger eye, half matte black stone beads with a silver chain and toggle clasp. For men.",
+   "stock": 4,
+   "price": 249,
+   "tag": "New",
+   "kw": "tiger eye black stone bead men",
+   "images": [
+    "bracelets/tiger-eye-black-stone-chain-bracelet-01",
+    "bracelets/tiger-eye-black-stone-chain-bracelet-02",
+    "bracelets/tiger-eye-black-stone-chain-bracelet-03"
+   ]
+  },
+  {
+   "id": 86,
+   "name": "Women's Stone Bracelet, Gold",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Gold bracelet with clear baguette-cut stones. For women.",
+   "stock": 2,
+   "price": 199,
+   "tag": "New",
+   "kw": "women stone gold baguette",
+   "images": [
+    "bracelets/womens-stone-bracelet-gold-01"
+   ]
+  },
+  {
+   "id": 87,
+   "name": "Women's Stone Bracelet, Silver",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Silver bracelet with clear baguette-cut stones. For women.",
+   "stock": 2,
+   "price": 199,
+   "tag": "New",
+   "kw": "women stone silver baguette",
+   "images": [
+    "bracelets/womens-stone-bracelet-silver-01"
+   ]
+  },
+  {
+   "id": 88,
+   "name": "Snake Chain Bracelet and Anklet 2 in 1, Silver",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Flat snake chain that works as a bracelet or an anklet. Extender chain with a heart charm.",
+   "stock": 3,
+   "price": 149,
+   "tag": "New",
+   "kw": "snake chain anklet silver 2 in 1",
+   "images": [
+    "bracelets/snake-chain-bracelet-anklet-silver-01",
+    "bracelets/snake-chain-bracelet-anklet-silver-02"
+   ]
+  },
+  {
+   "id": 89,
+   "name": "Snake Chain Bracelet and Anklet 2 in 1, Gold",
+   "cat": "Bracelets",
+   "style": "Classic",
+   "material": "",
+   "size": "Free size (adjustable)",
+   "note": "Flat snake chain that works as a bracelet or an anklet. Extender chain with a heart charm.",
+   "stock": 2,
+   "price": 149,
+   "tag": "New",
+   "kw": "snake chain anklet gold 2 in 1",
+   "images": [
+    "bracelets/snake-chain-bracelet-anklet-gold-01"
+   ]
+  }
+ ]
+}
