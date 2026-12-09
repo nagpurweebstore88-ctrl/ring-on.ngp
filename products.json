@@ -1640,6 +1640,259 @@
    "images": [
     "bracelets/snake-chain-bracelet-anklet-gold-01"
    ]
+  },
+  {
+   "id": 1000,
+   "name": "Figaro Chain (Textured)",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Textured Figaro-style chain with long and short links. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "figaro chain (textured) chain necklace",
+   "images": [
+    "chains/figaro-chain-01",
+    "chains/figaro-chain-02",
+    "chains/figaro-chain-zoom"
+   ]
+  },
+  {
+   "id": 1001,
+   "name": "Ball Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Fine polished ball chain. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "ball chain chain necklace",
+   "images": [
+    "chains/ball-chain-01",
+    "chains/ball-chain-zoom"
+   ]
+  },
+  {
+   "id": 1002,
+   "name": "Rope Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Twisted rope chain in polished silver. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "rope chain chain necklace",
+   "images": [
+    "chains/rope-chain-01",
+    "chains/rope-chain-02",
+    "chains/rope-chain-zoom"
+   ]
+  },
+  {
+   "id": 1003,
+   "name": "Wheat Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Braided wheat chain with a bold woven look. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "wheat chain chain necklace",
+   "images": [
+    "chains/wheat-chain-01",
+    "chains/wheat-chain-02",
+    "chains/wheat-chain-zoom",
+    "chains/wheat-chain-03"
+   ]
+  },
+  {
+   "id": 1004,
+   "name": "Wide Mesh Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Wide flat mesh chain. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "wide mesh chain chain necklace",
+   "images": [
+    "chains/wide-mesh-chain-01",
+    "chains/wide-mesh-chain-02",
+    "chains/wide-mesh-chain-zoom"
+   ]
+  },
+  {
+   "id": 1005,
+   "name": "Fine Mesh Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Slim flat mesh chain with a smooth drape. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "fine mesh chain chain necklace",
+   "images": [
+    "chains/fine-mesh-chain-01",
+    "chains/fine-mesh-chain-02",
+    "chains/fine-mesh-chain-zoom"
+   ]
+  },
+  {
+   "id": 1006,
+   "name": "Thin Snake Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Thin, smooth snake chain. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "thin snake chain chain necklace",
+   "images": [
+    "chains/thin-snake-chain-01",
+    "chains/thin-snake-chain-02",
+    "chains/thin-snake-chain-zoom"
+   ]
+  },
+  {
+   "id": 1007,
+   "name": "Thin Herringbone Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Flat herringbone chain. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "thin herringbone chain necklace",
+   "images": [
+    "chains/herringbone-chain-01",
+    "chains/herringbone-chain-02",
+    "chains/herringbone-chain-zoom",
+    "chains/herringbone-chain-03"
+   ]
+  },
+  {
+   "id": 1008,
+   "name": "OG Snake Chain (Herringbone Chain)",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Reversible herringbone chain. Polished silver on one side, snake-skin texture on the other. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "og snake chain herringbone reversible snake texture antique black silver chain necklace",
+   "images": [
+    "chains/antique-black-herringbone-chain-01",
+    "chains/og-snake-chain-front",
+    "chains/antique-black-herringbone-chain-zoom",
+    "chains/antique-black-herringbone-chain-02"
+   ]
+  },
+  {
+   "id": 1009,
+   "name": "Chunky Curb Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Heavy polished curb chain. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "chunky curb chain chain necklace",
+   "images": [
+    "chains/chunky-curb-chain-01",
+    "chains/chunky-curb-chain-02",
+    "chains/chunky-curb-chain-zoom"
+   ]
+  },
+  {
+   "id": 1010,
+   "name": "Classic Curb Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Classic curb chain in a satin silver finish. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "classic curb chain chain necklace",
+   "images": [
+    "chains/classic-curb-chain-01",
+    "chains/classic-curb-chain-02",
+    "chains/classic-curb-chain-zoom"
+   ]
+  },
+  {
+   "id": 1011,
+   "name": "Slim Curb Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Slim curb chain. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "slim curb chain chain necklace",
+   "images": [
+    "chains/slim-curb-chain-01",
+    "chains/slim-curb-chain-02",
+    "chains/slim-curb-chain-zoom"
+   ]
+  },
+  {
+   "id": 1012,
+   "name": "Fine Curb Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Very fine curb chain. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "fine curb chain chain necklace",
+   "images": [
+    "chains/fine-curb-chain-01",
+    "chains/fine-curb-chain-02",
+    "chains/fine-curb-chain-zoom"
+   ]
+  },
+  {
+   "id": 1013,
+   "name": "Matte Black Box Chain",
+   "cat": "Chains",
+   "style": "Classic",
+   "material": "",
+   "size": "",
+   "note": "Matte black box chain. For men and women.",
+   "stock": 3,
+   "price": 250,
+   "tag": "New",
+   "kw": "matte black box chain chain necklace",
+   "images": [
+    "chains/matte-black-box-chain-01",
+    "chains/matte-black-box-chain-zoom"
+   ]
   }
  ]
 }

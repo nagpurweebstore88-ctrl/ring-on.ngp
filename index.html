@@ -158,6 +158,29 @@ header{position:relative}
 .weebban i{display:block;font-style:normal;font-size:.9rem;color:#cfc4ee;margin-top:3px}
 @keyframes wpulse{50%{box-shadow:0 0 34px 6px rgba(139,61,255,.85)}}
 @media(prefers-reduced-motion:reduce){.weebban{animation:none}}
+
+/* category rows: horizontal scrolling shelves */
+.shelf{margin:0 0 26px}
+.shead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:8px}
+.stitle{background:none;border:none;padding:0;text-align:left;font-family:var(--display);font-weight:400;font-size:1.9rem;line-height:1.1;display:flex;align-items:baseline;gap:8px}
+.stitle small{font-family:var(--body);font-size:.8rem;color:var(--dim);-webkit-text-fill-color:var(--dim)}
+.sall{background:none;border:1px solid var(--edge);border-radius:2px;padding:4px 12px;font-family:var(--label);font-weight:600;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.swrap{position:relative}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;padding:6px 4px 12px;margin:0 -4px;scrollbar-width:thin;scrollbar-color:#6b6b76 transparent}
+.strip::-webkit-scrollbar{height:6px}.strip::-webkit-scrollbar-thumb{background:#6b6b76;border-radius:3px}
+.mc{flex:0 0 150px;scroll-snap-align:start;background:var(--card);border:1px solid var(--edge);border-radius:2px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;min-width:0}
+@media(min-width:700px){.mc{flex-basis:185px}}
+.mc .pic{aspect-ratio:1}
+.mc .info{padding:8px 9px 10px;gap:3px}
+.mc .name{font-size:.88rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em}
+.mc .price{font-size:1rem;padding-top:2px}
+.mc .stock{font-size:.72rem;padding:1px 7px}
+.mc.out{opacity:.6}
+.mall{flex:0 0 120px;scroll-snap-align:start;display:grid;place-items:center;text-align:center;border:1px dashed var(--edge);border-radius:2px;background:transparent;font-family:var(--label);font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:.8rem;padding:10px}
+.arr{display:none;position:absolute;top:calc(50% - 26px);z-index:2;width:38px;height:52px;border:1px solid var(--edge);background:rgba(5,5,7,.88);font-size:1.5rem;line-height:1;border-radius:2px}
+.noscroll .arr{display:none!important}
+.arr.l{left:-6px}.arr.r{right:-6px}
+@media(hover:hover) and (min-width:700px){.arr{display:block}}
 </style>
 </head>
 <body>
@@ -174,7 +197,7 @@ header{position:relative}
   <p class="lead">Choose your pieces, add them to the cart and send the order on WhatsApp. We confirm everything in chat.</p>
 </header>
 
-<main id="home"><a class="weebban" id="weeb2" target="_blank" rel="noopener"><img src="images/weeb-logo.jpg" alt="" width="300" height="261"><span><b>Love anime? Visit our Nagpur Weeb Store</b><i>Figures, posters, stickers, keychains and more. Tap to check it out &rarr;</i></span></a><h2 class="sec chrome">Shop by category</h2><div class="folders" id="folders"></div></main>
+<main id="home"><a class="weebban" id="weeb2" target="_blank" rel="noopener"><img src="images/weeb-logo.jpg" alt="" width="300" height="261"><span><b>Love anime? Visit our Nagpur Weeb Store</b><i>Figures, posters, stickers, keychains and more. Tap to check it out &rarr;</i></span></a><h2 class="sec chrome">Shop by category</h2><div id="folders"></div></main>
 
 <section id="folder" hidden>
   <div class="tools">
@@ -325,22 +348,31 @@ document.addEventListener("click",e=>{
   const th=e.target.closest("[data-th]"); if(th){ showImg(th.dataset.th); return; }
   const co=e.target.closest("[data-co]"); if(co){ pickColor(co.dataset.co); return; }
   const sz=e.target.closest("[data-sz]"); if(sz){ sel.size=sz.dataset.sz; document.querySelectorAll("[data-sz]").forEach(x=>x.classList.toggle("on",x===sz)); return; }
-  const c=e.target.closest("#grid .card"); if(c) location.hash="#/p/"+c.dataset.id;
+  const sc=e.target.closest("[data-sc]"); if(sc){ const st=sc.parentNode.querySelector(".strip"); st.scrollBy({left:sc.dataset.sc*st.clientWidth*.8,behavior:"smooth"}); return; }
+  const c=e.target.closest("#grid .card, .mc"); if(c) location.hash="#/p/"+c.dataset.id;
   const f=e.target.closest("[data-f]"); if(f) location.hash="#/c/"+encodeURIComponent(f.dataset.f);
 });
 document.addEventListener("keydown",e=>{
-  if(e.key==="Enter"){ const c=e.target.closest&&e.target.closest("#grid .card"); if(c && e.target===c) location.hash="#/p/"+c.dataset.id; }
+  if(e.key==="Enter"){ const c=e.target.closest&&e.target.closest("#grid .card, .mc"); if(c && e.target===c) location.hash="#/p/"+c.dataset.id; }
 });
 $("back").onclick=()=>{location.hash="#/"};
 $("pback").onclick=()=>{ nav>0 ? history.back() : location.hash="#/c/"+encodeURIComponent(cat); };
 $("style").onchange=e=>{style=e.target.value;grid();};
 $("q").oninput=e=>{term=e.target.value.toLowerCase();grid();};
 
-const COVERS={"Rings":"rings","Pendants":"pendants","Bracelets":"bracelets"};
+function mini(p){
+  return `<article class="mc${sold(p)?" out":""}" data-id="${p.id}" tabindex="0">
+    <div class="pic">${iconFor(p.cat)}${p.image?imgTag(p,p.name):""}${sold(p)?'<span class="tag red">Sold out</span>':p.tag?`<span class="tag">${esc(p.tag)}</span>`:""}</div>
+    <div class="info"><div class="name">${esc(p.name)}</div>${stockHtml(p)}<div class="price">${rs(p.price)}</div></div></article>`;
+}
 function home(){
+  const MAX=24;
   $("folders").innerHTML = CATEGORIES.map(c=>{
-    const l=PRODUCTS.filter(p=>p.cat===c), cv=l.find(p=>p.image), cc=COVERS[c];
-    return `<button class="fold" data-f="${esc(c)}"><div class="cov">${iconFor(c)}${cc?`<img src="images/covers/${cc}.jpg" alt="${esc(c)}">`:(cv?imgTag(cv,""):"")}</div><b class="chrome">${esc(c)}</b><small>${l.filter(p=>!sold(p)).length?l.filter(p=>!sold(p)).length+" piece"+(l.filter(p=>!sold(p)).length>1?"s":"")+" in stock":(l.length?"Sold out":"Coming soon")}</small></button>`;
+    const l=PRODUCTS.filter(p=>p.cat===c).sort((a,b)=>sold(a)-sold(b)), n=l.filter(p=>!sold(p)).length;
+    const cnt=n?n+" in stock":(l.length?"Sold out":"Coming soon");
+    const body=l.length?l.slice(0,MAX).map(mini).join("")+(l.length>MAX?`<button class="mall" data-f="${esc(c)}">See all ${l.length} &rarr;</button>`:""):'<p class="note" style="padding:14px 4px">New pieces are coming soon.</p>';
+    return `<section class="shelf"><div class="shead"><button class="stitle" data-f="${esc(c)}" aria-label="Open all ${esc(c)}"><span class="chrome">${esc(c)}</span> <small>${cnt}</small></button><button class="sall" data-f="${esc(c)}">View all &rarr;</button></div>
+    <div class="swrap${l.length>1?"":" noscroll"}"><button class="arr l" data-sc="-1" aria-label="Scroll left">&lsaquo;</button><div class="strip">${body}</div><button class="arr r" data-sc="1" aria-label="Scroll right">&rsaquo;</button></div></section>`;
   }).join("");
 }
 
@@ -448,6 +480,9 @@ $("send").addEventListener("click",e=>{
 });
 
 fetch("products.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  if(!(d.products||[]).some(p=>p.cat==="Chains")) return fetch("chains-new.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(c=>{ d.products=(d.products||[]).concat(c); return d; }).catch(()=>d);
+  return d;
+}).then(d=>{
   PRODUCTS=d.products||[]; if(d.categories) CATEGORIES=d.categories; SIZES=d.sizes||[];
   PRODUCTS.forEach(p=>{ if(p.colors) p.images=p.colors[0].images; p.image=(p.images&&p.images[0])||""; });
   home(); route(); update();
