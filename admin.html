@@ -39,9 +39,16 @@ h1{font-size:1.4rem}h2{font-size:1.15rem;margin-bottom:6px}
 .pill{font-weight:800;font-size:.8rem;padding:2px 8px;border-radius:4px;border:1.5px solid currentColor}
 .g{color:var(--g)}.o{color:var(--o)}.r{color:var(--r)}.n{color:var(--dim)}
 .photos{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-.ph{position:relative;width:96px}
-.ph img{width:96px;height:96px;object-fit:cover;border-radius:6px;border:1px solid var(--edge);display:block}
-.ph button{width:100%;margin-top:4px;padding:4px;font-size:.75rem;border-radius:4px;border:1px solid var(--edge);background:#14141b}
+.ph{position:relative;width:104px}
+.ph img{width:104px;height:104px;object-fit:cover;border-radius:6px;border:1px solid var(--edge);display:block}
+.ph .pb{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:4px}
+.ph button{width:100%;padding:6px 2px;font-size:.75rem;border-radius:4px;border:1px solid var(--edge);background:#14141b}
+.ph button.wide{grid-column:1/-1}
+#cdlg .stage{touch-action:none;background:#000;border-radius:8px;display:block;margin:10px auto 0;max-width:100%;cursor:grab}
+.asp{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.asp button{padding:6px 12px;border-radius:6px;border:1px solid var(--edge);background:#14141b}
+.asp button.on{background:var(--chrome);color:#0a0a0d;border-color:transparent;font-weight:700}
+input[type=range]{padding:0;height:28px;accent-color:#c9c9ce}
 .ph .cov{position:absolute;top:4px;left:4px;background:var(--g);color:#000;font-size:.65rem;font-weight:800;padding:1px 6px;border-radius:3px}
 .drop{border:2px dashed var(--edge);border-radius:10px;padding:18px;text-align:center;color:var(--dim);margin-top:8px}
 .drop.on{border-color:var(--acc);color:var(--ink)}
@@ -146,6 +153,20 @@ code{background:#1a1a22;padding:1px 6px;border-radius:4px}
   <div class="prog"><i id="pbar"></i></div>
   <p class="err" id="perr"></p>
   <div style="text-align:right;margin-top:14px"><button class="btn" id="pclose" hidden>Close</button></div>
+</div></dialog>
+
+<!-- CROP DIALOG -->
+<dialog id="cdlg"><div class="dlg">
+  <h2>Crop photo</h2>
+  <p class="small">Drag the photo to move it. Pinch, scroll or use the slider to zoom in. The bright area is what customers will see.</p>
+  <canvas id="stage" class="stage"></canvas>
+  <label for="zr">Zoom</label><input id="zr" type="range" min="0" max="100" value="0">
+  <div class="asp" id="asp"><button data-a="1" class="on">Square</button><button data-a="0.8">4:5 tall</button><button data-a="0.75">3:4 tall</button><button data-a="1.3333">4:3 wide</button></div>
+  <p class="err" id="cerr"></p>
+  <div style="display:flex;gap:8px;justify-content:space-between;margin-top:16px;flex-wrap:wrap">
+    <button class="btn ghost" id="ccancel">Cancel</button>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost" id="ccopy">Save as new copy</button><button class="btn" id="capply">Replace this photo</button></div>
+  </div>
 </div></dialog>
 
 <div class="toast" id="toast" role="status"></div>
@@ -286,10 +307,12 @@ function openEdit(p, isNew){
 function renderPhotos(){
   const im = editing.images||[];
   $("photos").innerHTML = im.map((p,i)=>`<div class="ph"><img src="${esc(imgSrc(p))}" alt="">${i===0?'<span class="cov">COVER</span>':""}
-    ${i>0?`<button data-ph="cover" data-i="${i}">Make cover</button>`:""}<button data-ph="del" data-i="${i}">Remove</button></div>`).join("");
+    <div class="pb"><button data-ph="crop" data-i="${i}">Crop</button><button data-ph="dup" data-i="${i}">Duplicate</button>${i>0?`<button data-ph="cover" data-i="${i}">Make cover</button>`:""}<button data-ph="del" data-i="${i}">Remove</button></div></div>`).join("");
 }
-$("photos").addEventListener("click", e => {
+$("photos").addEventListener("click", async e => {
   const b=e.target.closest("[data-ph]"); if(!b) return; const i=+b.dataset.i, im=editing.images;
+  if(b.dataset.ph==="crop"){ openCrop(i); return; }
+  if(b.dataset.ph==="dup"){ try{ await duplicatePhoto(i); toast("Photo duplicated"); }catch(err){ $("derr").textContent=err.message; } renderPhotos(); return; }
   if(b.dataset.ph==="del"){ const [x]=im.splice(i,1); if(pending.has(x)){ URL.revokeObjectURL(pending.get(x).url); pending.delete(x); } }
   else { const [x]=im.splice(i,1); im.unshift(x); }
   renderPhotos();
@@ -299,13 +322,16 @@ $("drop").addEventListener("dragover", e => { e.preventDefault(); $("drop").clas
 $("drop").addEventListener("dragleave", () => $("drop").classList.remove("on"));
 $("drop").addEventListener("drop", e => { e.preventDefault(); $("drop").classList.remove("on"); addFiles(e.dataTransfer.files); });
 $("file").onchange = e => { addFiles(e.target.files); e.target.value=""; };
+function toBlob(c,q){ return new Promise((res,rej)=>c.toBlob(b=>b?res(b):rej(new Error("Could not read the photo")),"image/jpeg",q||.84)); }
+function scaled(img,m){ const k=Math.min(1,m/Math.max(img.width,img.height)), c=document.createElement("canvas");
+  c.width=Math.round(img.width*k); c.height=Math.round(img.height*k);
+  const x=c.getContext("2d"); x.fillStyle="#000"; x.fillRect(0,0,c.width,c.height); x.drawImage(img,0,0,c.width,c.height); return c; }
 function resize(file){
   return new Promise((res,rej)=>{
     const img=new Image(), u=URL.createObjectURL(file);
-    img.onload=()=>{ const m=1000, k=Math.min(1,m/Math.max(img.width,img.height)), c=document.createElement("canvas");
-      c.width=Math.round(img.width*k); c.height=Math.round(img.height*k);
-      const x=c.getContext("2d"); x.fillStyle="#000"; x.fillRect(0,0,c.width,c.height); x.drawImage(img,0,0,c.width,c.height);
-      URL.revokeObjectURL(u); c.toBlob(b=>b?res(b):rej(new Error("Could not read the photo")),"image/jpeg",.84); };
+    img.onload=async()=>{ try{ const out={ blob:await toBlob(scaled(img,1000)) };
+      if(Math.max(img.width,img.height)>1000) out.full=await toBlob(scaled(img,2200),.9);   /* bigger copy kept only for cropping */
+      URL.revokeObjectURL(u); res(out); }catch(e){ URL.revokeObjectURL(u); rej(e); } };
     img.onerror=()=>{ URL.revokeObjectURL(u); rej(new Error("This file is not a photo the browser can open: "+file.name)); };
     img.src=u;
   });
@@ -315,14 +341,88 @@ async function addFiles(files){
   const base = slug($("f_name").value||"product");
   for(const f of files){
     try{
-      const blob = await resize(f);
+      const {blob,full} = await resize(f);
       const path = "uploads/"+base+"-"+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
-      pending.set(path,{blob,url:URL.createObjectURL(blob)});
+      pending.set(path,{blob,full,url:URL.createObjectURL(blob)});
       (editing.images=editing.images||[]).push(path);
     }catch(e){ $("derr").textContent=e.message; }
   }
   renderPhotos();
 }
+
+/* ---------- duplicate + crop ---------- */
+const newPath = () => "uploads/"+slug($("f_name").value||"product")+"-"+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+async function blobOf(path){
+  if(pending.has(path)) return pending.get(path);
+  const r = await fetch("images/"+path+".jpg?t="+Date.now(), {cache:"no-store"});
+  if(!r.ok) throw new Error("Could not load that photo ("+r.status+")");
+  return { blob: await r.blob() };
+}
+async function duplicatePhoto(i){
+  const im = editing.images, src = await blobOf(im[i]), path = newPath();
+  pending.set(path,{blob:src.blob,full:src.full,url:URL.createObjectURL(src.blob)});
+  im.splice(i+1,0,path);
+}
+let cr = null;
+const STAGE = () => Math.min(360, Math.floor(innerWidth*0.82));
+function crFrame(){ const S=cr.S, a=cr.asp, m=14; let fw=S-2*m, fh=fw/a; if(fh>S-2*m){ fh=S-2*m; fw=fh*a; } cr.fw=fw; cr.fh=fh; cr.fx=(S-fw)/2; cr.fy=(S-fh)/2; cr.min=Math.max(fw/cr.iw,fh/cr.ih); cr.max=cr.min*8; }
+function crClamp(){ cr.s=Math.max(cr.min,Math.min(cr.max,cr.s)); const hw=cr.fw/2/cr.s, hh=cr.fh/2/cr.s; cr.cx=Math.max(hw,Math.min(cr.iw-hw,cr.cx)); cr.cy=Math.max(hh,Math.min(cr.ih-hh,cr.cy)); }
+function crDraw(){
+  const c=$("stage"), x=c.getContext("2d"), d=cr.dpr, S=cr.S; x.setTransform(d,0,0,d,0,0); x.fillStyle="#000"; x.fillRect(0,0,S,S);
+  const ox=cr.fx+cr.fw/2-cr.cx*cr.s, oy=cr.fy+cr.fh/2-cr.cy*cr.s, w=cr.iw*cr.s, h=cr.ih*cr.s;
+  x.globalAlpha=.35; x.drawImage(cr.img,ox,oy,w,h); x.globalAlpha=1;
+  x.save(); x.beginPath(); x.rect(cr.fx,cr.fy,cr.fw,cr.fh); x.clip(); x.drawImage(cr.img,ox,oy,w,h); x.restore();
+  x.strokeStyle="#fff"; x.lineWidth=1.5; x.strokeRect(cr.fx,cr.fy,cr.fw,cr.fh);
+  x.strokeStyle="rgba(255,255,255,.3)"; x.lineWidth=1; x.beginPath();
+  for(let k=1;k<3;k++){ x.moveTo(cr.fx+cr.fw*k/3,cr.fy); x.lineTo(cr.fx+cr.fw*k/3,cr.fy+cr.fh); x.moveTo(cr.fx,cr.fy+cr.fh*k/3); x.lineTo(cr.fx+cr.fw,cr.fy+cr.fh*k/3); } x.stroke();
+  $("zr").value = Math.round(Math.log(cr.s/cr.min)/Math.log(8)*100);
+}
+function crSetAspect(a){ const rel=cr.s/cr.min; cr.asp=a; crFrame(); cr.s=cr.min*Math.max(1,rel||1); crClamp(); crDraw();
+  document.querySelectorAll("#asp button").forEach(b=>b.classList.toggle("on",+b.dataset.a===a)); }
+async function openCrop(i){
+  $("cerr").textContent="";
+  try{
+    const src = await blobOf(editing.images[i]);
+    const url = URL.createObjectURL(src.full||src.blob), img = new Image();
+    await new Promise((res,rej)=>{ img.onload=res; img.onerror=()=>rej(new Error("Could not open this photo")); img.src=url; });
+    const S=STAGE(), dpr=Math.min(2,window.devicePixelRatio||1), c=$("stage");
+    c.width=S*dpr; c.height=S*dpr; c.style.width=S+"px"; c.style.height=S+"px";
+    cr={ i, url, img, iw:img.naturalWidth, ih:img.naturalHeight, S, dpr, asp:1, ptr:new Map(), pd:0, ps:1 };
+    crFrame(); cr.s=cr.min; cr.cx=cr.iw/2; cr.cy=cr.ih/2; crClamp();
+    document.querySelectorAll("#asp button").forEach(b=>b.classList.toggle("on",+b.dataset.a===1));
+    crDraw(); $("cdlg").showModal();
+  }catch(e){ $("derr").textContent=e.message; }
+}
+function crClose(){ if(cr){ URL.revokeObjectURL(cr.url); cr=null; } $("cdlg").close(); }
+$("ccancel").onclick = crClose;
+$("cdlg").addEventListener("cancel", ()=>{ if(cr){ URL.revokeObjectURL(cr.url); cr=null; } });
+$("asp").onclick = e => { const b=e.target.closest("button"); if(b&&cr) crSetAspect(+b.dataset.a); };
+$("zr").oninput = e => { if(!cr) return; cr.s=cr.min*Math.pow(8,e.target.value/100); crClamp(); crDraw(); };
+const stg = $("stage"), dist2 = m => { const [a,b]=[...m.values()]; return Math.hypot(a.x-b.x,a.y-b.y); };
+stg.addEventListener("pointerdown", e => { if(!cr) return; stg.setPointerCapture(e.pointerId); cr.ptr.set(e.pointerId,{x:e.clientX,y:e.clientY}); if(cr.ptr.size===2){ cr.pd=dist2(cr.ptr); cr.ps=cr.s; } });
+stg.addEventListener("pointermove", e => { if(!cr) return; const o=cr.ptr.get(e.pointerId); if(!o) return; const n={x:e.clientX,y:e.clientY}; cr.ptr.set(e.pointerId,n);
+  if(cr.ptr.size===1){ cr.cx-=(n.x-o.x)/cr.s; cr.cy-=(n.y-o.y)/cr.s; }
+  else if(cr.ptr.size===2){ cr.s=cr.ps*dist2(cr.ptr)/cr.pd; }
+  crClamp(); crDraw(); });
+["pointerup","pointercancel"].forEach(t=>stg.addEventListener(t,e=>{ if(cr) cr.ptr.delete(e.pointerId); }));
+stg.addEventListener("wheel", e => { if(!cr) return; e.preventDefault(); cr.s*=e.deltaY<0?1.1:1/1.1; crClamp(); crDraw(); }, {passive:false});
+async function crExport(){
+  const sw=cr.fw/cr.s, sh=cr.fh/cr.s, sx=cr.cx-sw/2, sy=cr.cy-sh/2;
+  const long=Math.max(800,Math.min(1200,Math.round(Math.max(sw,sh)))), k=long/Math.max(sw,sh);
+  const c=document.createElement("canvas"); c.width=Math.round(sw*k); c.height=Math.round(sh*k);
+  const x=c.getContext("2d"); x.imageSmoothingQuality="high"; x.drawImage(cr.img,sx,sy,sw,sh,0,0,c.width,c.height);
+  return toBlob(c,.88);
+}
+async function crSave(replace){
+  try{
+    const blob=await crExport(), path=newPath(), im=editing.images, i=cr.i, old=im[i];
+    pending.set(path,{blob,url:URL.createObjectURL(blob)});
+    if(replace){ im[i]=path; if(pending.has(old)){ URL.revokeObjectURL(pending.get(old).url); pending.delete(old); } } else im.splice(i+1,0,path);
+    crClose(); renderPhotos(); toast(replace?"Photo cropped":"Cropped copy added");
+  }catch(e){ $("cerr").textContent=e.message; }
+}
+$("capply").onclick = () => crSave(true);
+$("ccopy").onclick = () => crSave(false);
 function readForm(){
   const p=editing;
   p.name=$("f_name").value.trim(); p.cat=$("f_cat").value; p.style=$("f_style").value.trim();
