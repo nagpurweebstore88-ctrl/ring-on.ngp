@@ -25,7 +25,7 @@
    "material": "",
    "size": "Free size (adjustable)",
    "note": "The viral snake ring. Fits most fingers.",
-   "stock": null,
+   "stock": 0,
    "price": 99,
    "tag": "Viral",
    "images": [
@@ -759,7 +759,7 @@
    "material": "",
    "size": "One size. Comes with a chain.",
    "note": "Layered chains with a black stone bar, snake accents and a small cross drop. Chain included.",
-   "stock": 1,
+   "stock": 0,
    "price": 299,
    "tag": "",
    "kw": "viral black stone multi-chain pendant pendant chain",
@@ -791,7 +791,7 @@
    "material": "",
    "size": "One size. Comes with a chain.",
    "note": "A skull over a sword between two feathered wings. Chain included.",
-   "stock": 4,
+   "stock": 3,
    "price": 249,
    "tag": "",
    "kw": "skull sword with wings pendant pendant chain",
@@ -807,7 +807,7 @@
    "material": "",
    "size": "One size. Comes with a chain.",
    "note": "Wolf head medallion with the Witcher look. Chain included.",
-   "stock": 3,
+   "stock": 2,
    "price": 150,
    "tag": "",
    "kw": "witcher wolf pendant pendant chain",
@@ -823,7 +823,7 @@
    "material": "",
    "size": "One size. Comes with a chain.",
    "note": "Sharp three-pronged trident. Chain included.",
-   "stock": 6,
+   "stock": 4,
    "price": 150,
    "tag": "",
    "kw": "trident (trishul) pendant pendant chain",
@@ -877,22 +877,6 @@
    "kw": "anchor pendant pendant chain",
    "images": [
     "pendants/anchor"
-   ]
-  },
-  {
-   "id": 55,
-   "name": "Itachi's Sharingan Pendant",
-   "cat": "Pendants",
-   "style": "Anime",
-   "material": "",
-   "size": "One size. Comes with a chain.",
-   "note": "Red Mangekyo Sharingan pendant on a black cord. Chain included.",
-   "stock": 1,
-   "price": 150,
-   "tag": "",
-   "kw": "itachi's sharingan pendant pendant chain",
-   "images": [
-    "pendants/itachi-sharingan"
    ]
   },
   {
@@ -967,7 +951,7 @@
    "material": "",
    "size": "One size. Comes with a chain.",
    "note": "Round compass medallion with a gold-tone star. Chain included.",
-   "stock": 2,
+   "stock": 0,
    "price": 150,
    "tag": "",
    "kw": "compass pendant pendant chain",
@@ -1143,7 +1127,7 @@
    "material": "",
    "size": "One size. Comes with a chain.",
    "note": "Black heart with bat wings. Chain included.",
-   "stock": 1,
+   "stock": 0,
    "price": 150,
    "tag": "",
    "kw": "heart with wings pendant pendant chain",
@@ -1387,7 +1371,7 @@
    "material": "",
    "size": "One size. Comes with an anti-tarnish chain.",
    "note": "Open heart knotted on a fine silver chain. Anti-tarnish. Comes with an anti-tarnish chain.",
-   "stock": 0,
+   "stock": 6,
    "price": 150,
    "tag": "New",
    "kw": "heart silver love",
@@ -1404,7 +1388,7 @@
    "material": "",
    "size": "One size. Comes with an anti-tarnish chain.",
    "note": "Open heart knotted on a fine gold chain. Anti-tarnish. Comes with an anti-tarnish chain.",
-   "stock": 0,
+   "stock": 6,
    "price": 150,
    "tag": "New",
    "kw": "heart gold love",
@@ -1437,7 +1421,7 @@
    "material": "",
    "size": "",
    "note": "Gold bracelet with pink crystal tulip leaves. Anti-tarnish.",
-   "stock": 0,
+   "stock": 4,
    "price": 300,
    "tag": "New",
    "kw": "tulip gold pink flower crystal bracelet",
@@ -1501,29 +1485,13 @@
    "material": "",
    "size": "Free size (adjustable)",
    "note": "Chunky U-shaped links with ball ends. For men.",
-   "stock": 2,
+   "stock": 0,
    "price": 199,
    "tag": "New",
    "kw": "men chain bracelet u-link ball bracelet",
    "images": [
     "bracelets/u-link-ball-bracelet-01",
     "bracelets/u-link-ball-bracelet-02"
-   ]
-  },
-  {
-   "id": 46,
-   "name": "Tulip Anti-Tarnish Bracelet and Pendant Combo",
-   "cat": "More Accessories",
-   "style": "Classic",
-   "material": "",
-   "size": "Bracelet and pendant set. Pendant comes with an anti-tarnish chain.",
-   "note": "Gold and pink crystal tulip bracelet with the matching pendant. Anti-tarnish. Comes with an anti-tarnish chain.",
-   "stock": null,
-   "price": 500,
-   "tag": "New",
-   "kw": "tulip combo set gold pink bracelet pendant",
-   "images": [
-    "sets/tulip-bracelet-pendant-combo-01"
    ]
   },
   {
@@ -1566,7 +1534,7 @@
    "material": "",
    "size": "Free size (adjustable)",
    "note": "Half tiger eye, half matte black stone beads with a silver chain and toggle clasp. For men.",
-   "stock": 4,
+   "stock": 0,
    "price": 249,
    "tag": "New",
    "kw": "tiger eye black stone bead men",
@@ -1654,9 +1622,8 @@
    "tag": "New",
    "kw": "figaro chain (textured) chain necklace",
    "images": [
-    "chains/figaro-chain-01",
-    "chains/figaro-chain-02",
-    "chains/figaro-chain-zoom"
+    "uploads/figaro-chain-textured-mxhzh4836kv",
+    "uploads/figaro-chain-textured-mxhzfieobit"
    ]
   },
   {
@@ -1672,8 +1639,8 @@
    "tag": "New",
    "kw": "ball chain chain necklace",
    "images": [
-    "chains/ball-chain-01",
-    "chains/ball-chain-zoom"
+    "uploads/ball-chain-mxhzjw96lou",
+    "uploads/ball-chain-mxhzjf42a4e"
    ]
   },
   {
@@ -1689,9 +1656,9 @@
    "tag": "New",
    "kw": "rope chain chain necklace",
    "images": [
-    "chains/rope-chain-01",
-    "chains/rope-chain-02",
-    "chains/rope-chain-zoom"
+    "uploads/rope-chain-mxhzlvofm6d",
+    "uploads/rope-chain-mxhzll7x96j",
+    "uploads/rope-chain-mxhzlbvfqz4"
    ]
   },
   {
@@ -1707,10 +1674,9 @@
    "tag": "New",
    "kw": "wheat chain chain necklace",
    "images": [
-    "chains/wheat-chain-01",
-    "chains/wheat-chain-02",
-    "chains/wheat-chain-zoom",
-    "chains/wheat-chain-03"
+    "uploads/wheat-chain-mxhznoh4jkz",
+    "uploads/wheat-chain-mxhzn76qidd",
+    "uploads/wheat-chain-mxhznhu152d"
    ]
   },
   {
@@ -1726,9 +1692,9 @@
    "tag": "New",
    "kw": "wide mesh chain chain necklace",
    "images": [
-    "chains/wide-mesh-chain-01",
-    "chains/wide-mesh-chain-02",
-    "chains/wide-mesh-chain-zoom"
+    "uploads/wide-mesh-chain-mxhzovflqdn",
+    "uploads/wide-mesh-chain-mxhzo835oa7",
+    "uploads/wide-mesh-chain-mxhzodnhfg5"
    ]
   },
   {
@@ -1744,9 +1710,9 @@
    "tag": "New",
    "kw": "fine mesh chain chain necklace",
    "images": [
-    "chains/fine-mesh-chain-01",
-    "chains/fine-mesh-chain-02",
-    "chains/fine-mesh-chain-zoom"
+    "uploads/fine-mesh-chain-mxhzq3q3r7x",
+    "uploads/fine-mesh-chain-mxhzpr9uxvy",
+    "uploads/fine-mesh-chain-mxhzpyk6u96"
    ]
   },
   {
@@ -1762,9 +1728,9 @@
    "tag": "New",
    "kw": "thin snake chain chain necklace",
    "images": [
-    "chains/thin-snake-chain-01",
-    "chains/thin-snake-chain-02",
-    "chains/thin-snake-chain-zoom"
+    "uploads/thin-snake-chain-mxhzqye2d17",
+    "uploads/thin-snake-chain-mxhzqmtiypl",
+    "uploads/thin-snake-chain-mxhzqssk0tk"
    ]
   },
   {
@@ -1780,10 +1746,9 @@
    "tag": "New",
    "kw": "thin herringbone chain necklace",
    "images": [
-    "chains/herringbone-chain-01",
+    "uploads/thin-herringbone-chain-mxhzs21dqn9",
     "chains/herringbone-chain-02",
-    "chains/herringbone-chain-zoom",
-    "chains/herringbone-chain-03"
+    "uploads/thin-herringbone-chain-mxhzrvzqddc"
    ]
   },
   {
@@ -1799,10 +1764,10 @@
    "tag": "New",
    "kw": "og snake chain herringbone reversible snake texture antique black silver chain necklace",
    "images": [
-    "chains/antique-black-herringbone-chain-01",
-    "chains/og-snake-chain-front",
-    "chains/antique-black-herringbone-chain-zoom",
-    "chains/antique-black-herringbone-chain-02"
+    "uploads/og-snake-chain-herringbone-chain-mxhzx846sn7",
+    "uploads/og-snake-chain-herringbone-chain-mxhzw7tiwjo",
+    "uploads/og-snake-chain-herringbone-chain-mxhzvzyqbnh",
+    "uploads/og-snake-chain-herringbone-chain-mxhzwl4bnix"
    ]
   },
   {
@@ -1818,14 +1783,14 @@
    "tag": "New",
    "kw": "chunky curb chain chain necklace",
    "images": [
-    "chains/chunky-curb-chain-01",
-    "chains/chunky-curb-chain-02",
-    "chains/chunky-curb-chain-zoom"
+    "uploads/chunky-curb-chain-mxi00ip6kvs",
+    "uploads/chunky-curb-chain-mxi007ixzmf",
+    "uploads/chunky-curb-chain-mxi00egu80z"
    ]
   },
   {
    "id": 1010,
-   "name": "Classic Curb Chain",
+   "name": "Curb Chain long",
    "cat": "Chains",
    "style": "Classic",
    "material": "",
@@ -1836,27 +1801,27 @@
    "tag": "New",
    "kw": "classic curb chain chain necklace",
    "images": [
-    "chains/classic-curb-chain-01",
-    "chains/classic-curb-chain-02",
-    "chains/classic-curb-chain-zoom"
+    "uploads/classic-curb-chain-mxi01cqlhis",
+    "uploads/classic-curb-chain-mxi011y05ck",
+    "uploads/classic-curb-chain-mxi01p37j7a"
    ]
   },
   {
    "id": 1011,
-   "name": "Slim Curb Chain",
+   "name": "Curb Chain medium",
    "cat": "Chains",
    "style": "Classic",
    "material": "",
-   "size": "",
+   "size": "medium",
    "note": "Slim curb chain. For men and women.",
    "stock": 12,
    "price": 80,
    "tag": "New",
    "kw": "slim curb chain chain necklace",
    "images": [
-    "chains/slim-curb-chain-01",
-    "chains/slim-curb-chain-02",
-    "chains/slim-curb-chain-zoom"
+    "uploads/slim-curb-chain-mxi03shw3b8",
+    "uploads/slim-curb-chain-mxi0245k9f9",
+    "uploads/slim-curb-chain-mxi03nbybpn"
    ]
   },
   {
@@ -1872,9 +1837,9 @@
    "tag": "New",
    "kw": "fine curb chain chain necklace",
    "images": [
-    "chains/fine-curb-chain-01",
-    "chains/fine-curb-chain-02",
-    "chains/fine-curb-chain-zoom"
+    "uploads/fine-curb-chain-mxi06j0fnnl",
+    "uploads/fine-curb-chain-mxi06bsmijj",
+    "uploads/fine-curb-chain-mxi065a0wlt"
    ]
   },
   {
@@ -1890,8 +1855,9 @@
    "tag": "New",
    "kw": "matte black box chain chain necklace",
    "images": [
-    "chains/matte-black-box-chain-01",
-    "chains/matte-black-box-chain-zoom"
+    "uploads/matte-black-box-chain-mxi07hv3n1t",
+    "uploads/matte-black-box-chain-mxi07e2sjs8",
+    "uploads/matte-black-box-chain-mxi07559izh"
    ]
   }
  ]
